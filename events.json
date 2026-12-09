@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:49:00+01:00",
+  "updated": "2026-12-09T20:03:00+01:00",
   "events": [
     {
       "date": "2026-12-09",
@@ -106,10 +106,11 @@
       "comp": "Champions League · J6",
       "title": "Lens – Bodø/Glimt",
       "channels": [
-        "M+ Liga de Campeones 4"
+        "Por confirmar"
       ],
       "top": false,
-      "league": "champions"
+      "league": "champions",
+      "note": "M+ Liga de Campeones 4 es el Multi Champions: va cambiando entre partidos con los mejores momentos. Canal propio por confirmar"
     },
     {
       "date": "2026-12-09",
