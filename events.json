@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:03:00+01:00",
+  "updated": "2026-12-09T20:10:00+01:00",
   "events": [
     {
       "date": "2026-12-09",
@@ -106,11 +106,10 @@
       "comp": "Champions League · J6",
       "title": "Lens – Bodø/Glimt",
       "channels": [
-        "Por confirmar"
+        "M+ Liga de Campeones 8"
       ],
       "top": false,
-      "league": "champions",
-      "note": "M+ Liga de Campeones 4 es el Multi Champions: va cambiando entre partidos con los mejores momentos. Canal propio por confirmar"
+      "league": "champions"
     },
     {
       "date": "2026-12-09",
@@ -171,9 +170,8 @@
       "league": "premier-padel",
       "comp": "Premier Padel Finals · Cuartos",
       "title": "Triay/Salazar – Ortega/Araújo",
-      "note": "No antes de las 17:00. Después: Coello/Tapia – Navarro/Di Nenno",
+      "note": "No antes de las 17:00. Después: Coello/Tapia – Navarro/Di Nenno. También en Movistar Plus+; canal por confirmar",
       "channels": [
-        "Movistar Plus+",
         "Red Bull TV"
       ],
       "top": true
@@ -185,7 +183,8 @@
       "comp": "Europa League · J6",
       "title": "Olympique de Marsella – Celta",
       "channels": [
-        "M+ Liga de Campeones"
+        "M+ Liga de Campeones",
+        "Movistar Plus+"
       ],
       "top": true,
       "league": "europa"
@@ -209,11 +208,10 @@
       "comp": "Euroliga · J16",
       "title": "Zalgiris – Baskonia",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto 2"
       ],
       "top": false,
-      "league": "euroliga",
-      "note": "Canal por confirmar"
+      "league": "euroliga"
     },
     {
       "date": "2026-12-10",
@@ -222,11 +220,10 @@
       "comp": "Euroliga · J16",
       "title": "Valencia Basket – Estrella Roja",
       "channels": [
-        "Por confirmar"
+        "M+ Vamos"
       ],
       "top": false,
-      "league": "euroliga",
-      "note": "Canal por confirmar"
+      "league": "euroliga"
     },
     {
       "date": "2026-12-10",
@@ -235,7 +232,7 @@
       "comp": "Euroliga · J16",
       "title": "Paris Basketball – Real Madrid",
       "channels": [
-        "Movistar+ Baloncesto"
+        "M+ Baloncesto"
       ],
       "top": true,
       "league": "euroliga"
@@ -259,11 +256,10 @@
       "comp": "Europa League · J6",
       "title": "Milan – Sunderland",
       "channels": [
-        "Por confirmar"
+        "M+ Liga de Campeones 2"
       ],
       "top": false,
-      "league": "europa",
-      "note": "En un canal de M+ Liga de Campeones; número por confirmar"
+      "league": "europa"
     },
     {
       "date": "2026-12-11",
@@ -740,10 +736,10 @@
       "comp": "LaLiga Hypermotion · Aplazado J13",
       "title": "Granada – Tenerife",
       "channels": [
+        "LALIGA TV Hypermotion",
         "DAZN"
       ],
-      "top": true,
-      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
+      "top": true
     },
     {
       "date": "2026-12-09",
@@ -753,10 +749,13 @@
       "comp": "LaLiga Hypermotion · Aplazado J13",
       "title": "Andorra – Mallorca",
       "channels": [
-        "DAZN"
+        "LALIGA TV Hypermotion 2",
+        "DAZN",
+        "Replay",
+        "IB3"
       ],
       "top": false,
-      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
+      "note": "IB3, en abierto en Baleares"
     },
     {
       "date": "2026-12-09",
@@ -766,10 +765,10 @@
       "comp": "LaLiga Hypermotion",
       "title": "Castellón – Eibar",
       "channels": [
+        "LALIGA TV Hypermotion 3",
         "DAZN"
       ],
-      "top": false,
-      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-11",

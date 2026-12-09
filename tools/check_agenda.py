@@ -8,8 +8,10 @@ QUALITY = {'hd', 'fhd', 'uhd', 'sd', '4k', '8k', 'hdr', '1080', '1080p', '720', 
            '50fps', '60fps', 'bk', 'backup', 'alt', 'raw'}
 # Plataformas que emiten cada evento por separado: pueden repetirse en eventos a la vez.
 PLATFORMS = {'dazn', 'prime video', 'disney+', 'hbo max', 'red bull tv', 'youtube', 'twitch'}
-# Canales «multi»: van saltando entre los partidos que se emiten a la vez (los mejores momentos), no son el canal de un partido.
-MULTI = {'movistar liga de campeones 4': 'M+ Liga de Campeones 4 es el Multi Champions'}
+# Los canales multi (Multi Champions, multifútbol…) van saltando entre los partidos que se emiten a la vez con sus mejores
+# momentos: no son el canal de un partido. Su número cambia según la noche (en la Champions suele ser M+ Liga de Campeones 4
+# y en la Europa League M+ Liga de Campeones 3), así que aquí solo se reconocen por el nombre; el número de cada noche lo
+# comprueba quien prepara la agenda (es el canal que las guías ponen junto a todos los partidos a la vez).
 MINUTES = {'futbol': 115, 'baloncesto': 125, 'ciclismo': 70, 'padel': 120, 'tenis': 150, 'motor': 120}
 
 def key(name):  # la misma clave que usan las apps (docs/GUIA-DEPORTIVA.md, «Coincidencia de canales»)
@@ -38,8 +40,8 @@ def problems(agenda):
             if re.search(r'[()/]', c) or 'previsto' in c.lower():
                 out.append(f'Nombre con notas: «{c}» ({e["date"]} {e["time"]} {e["title"]}). Pon solo el canal y la nota en "note".')
             names.setdefault(key(c), set()).add(c)
-            if key(c) in MULTI or re.search(r'\bmulti', c, re.I):
-                out.append(f'Canal multi: «{c}» ({e["date"]} {e["time"]} {e["title"]}). {MULTI.get(key(c), "Es un canal multi")}: va cambiando entre partidos. '
+            if re.search(r'\bmulti', c, re.I):
+                out.append(f'Canal multi: «{c}» ({e["date"]} {e["time"]} {e["title"]}): va cambiando entre partidos. '
                            'Pon el canal propio del partido o «Por confirmar», y menciona el multi solo en "note".')
     out += [f'El mismo canal escrito de varias formas: {sorted(v)}. Usa una sola.' for v in names.values() if len(v) > 1]
     start = lambda e: datetime.strptime(e['date'] + ' ' + e['time'], '%Y-%m-%d %H:%M')
