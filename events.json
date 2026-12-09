@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:55:00+01:00",
+  "updated": "2026-12-09T19:49:00+01:00",
   "events": [
     {
       "date": "2026-12-09",
@@ -58,8 +58,7 @@
       "comp": "Champions League · J6",
       "title": "Arsenal – Real Madrid",
       "channels": [
-        "M+ Liga de Campeones",
-        "Orange TV"
+        "M+ Liga de Campeones"
       ],
       "top": true,
       "league": "champions"
@@ -83,7 +82,7 @@
       "comp": "Champions League · J6",
       "title": "Borussia Dortmund – Inter",
       "channels": [
-        "Movistar Liga de Campeones"
+        "M+ Liga de Campeones 6"
       ],
       "top": false,
       "league": "champions"
@@ -95,7 +94,43 @@
       "comp": "Champions League · J6",
       "title": "Liverpool – Oporto",
       "channels": [
-        "Movistar Liga de Campeones"
+        "M+ Liga de Campeones 5"
+      ],
+      "top": false,
+      "league": "champions"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "sport": "futbol",
+      "comp": "Champions League · J6",
+      "title": "Lens – Bodø/Glimt",
+      "channels": [
+        "M+ Liga de Campeones 4"
+      ],
+      "top": false,
+      "league": "champions"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "sport": "futbol",
+      "comp": "Champions League · J6",
+      "title": "Stuttgart – Lille",
+      "channels": [
+        "M+ Liga de Campeones 7"
+      ],
+      "top": false,
+      "league": "champions"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "sport": "futbol",
+      "comp": "Champions League · J6",
+      "title": "LASK – Fenerbahçe",
+      "channels": [
+        "M+ Liga de Campeones 9"
       ],
       "top": false,
       "league": "champions"
@@ -110,7 +145,7 @@
       "note": "Madrugada del miércoles al jueves",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto (Movistar Plus+)"
+        "DAZN Baloncesto"
       ],
       "top": false
     },
@@ -149,7 +184,6 @@
       "comp": "Europa League · J6",
       "title": "Olympique de Marsella – Celta",
       "channels": [
-        "Movistar Plus+",
         "M+ Liga de Campeones"
       ],
       "top": true,
@@ -174,10 +208,11 @@
       "comp": "Euroliga · J16",
       "title": "Zalgiris – Baskonia",
       "channels": [
-        "Movistar Plus+"
+        "Por confirmar"
       ],
       "top": false,
-      "league": "euroliga"
+      "league": "euroliga",
+      "note": "Canal por confirmar"
     },
     {
       "date": "2026-12-10",
@@ -186,10 +221,11 @@
       "comp": "Euroliga · J16",
       "title": "Valencia Basket – Estrella Roja",
       "channels": [
-        "Movistar Plus+"
+        "Por confirmar"
       ],
       "top": false,
-      "league": "euroliga"
+      "league": "euroliga",
+      "note": "Canal por confirmar"
     },
     {
       "date": "2026-12-10",
@@ -222,10 +258,11 @@
       "comp": "Europa League · J6",
       "title": "Milan – Sunderland",
       "channels": [
-        "Movistar Liga de Campeones"
+        "Por confirmar"
       ],
       "top": false,
-      "league": "europa"
+      "league": "europa",
+      "note": "En un canal de M+ Liga de Campeones; número por confirmar"
     },
     {
       "date": "2026-12-11",
@@ -271,9 +308,9 @@
       "sport": "baloncesto",
       "comp": "NBA Cup · Final",
       "title": "Final de la NBA Cup",
-      "note": "Madrugada del viernes al sábado, en Indianápolis",
+      "note": "Madrugada del viernes al sábado, en Indianápolis. Emisión prevista",
       "channels": [
-        "Prime Video (previsto)"
+        "Prime Video"
       ],
       "top": true,
       "league": "nba"
@@ -288,7 +325,7 @@
       "note": "Madrugada del viernes al sábado",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto (Movistar Plus+)"
+        "DAZN Baloncesto"
       ],
       "top": false
     },
@@ -453,7 +490,6 @@
       "comp": "Liga F",
       "title": "Real Sociedad – Atlético de Madrid",
       "channels": [
-        "Movistar Plus+",
         "DAZN"
       ],
       "top": false
@@ -514,8 +550,7 @@
       "comp": "Liga Endesa ACB",
       "title": "Leyma Coruña – Baskonia",
       "channels": [
-        "DAZN",
-        "Movistar Plus+"
+        "DAZN"
       ],
       "top": false,
       "league": "acb"
@@ -527,8 +562,7 @@
       "comp": "Liga Endesa ACB",
       "title": "Manresa – Valencia Basket",
       "channels": [
-        "DAZN",
-        "Movistar Plus+"
+        "DAZN"
       ],
       "top": false,
       "league": "acb"
@@ -552,8 +586,7 @@
       "comp": "Liga Endesa ACB",
       "title": "San Pablo Burgos – Barça",
       "channels": [
-        "DAZN",
-        "Movistar Plus+"
+        "DAZN"
       ],
       "top": false,
       "league": "acb"
@@ -577,8 +610,7 @@
       "comp": "LaLiga EA Sports · J16",
       "title": "Real Madrid – Osasuna",
       "channels": [
-        "DAZN LaLiga",
-        "Orange TV"
+        "DAZN LaLiga"
       ],
       "top": true,
       "league": "laliga"
@@ -592,7 +624,7 @@
       "title": "Boston Celtics – Brooklyn Nets",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto (Movistar Plus+)"
+        "DAZN Baloncesto"
       ],
       "top": false
     },
@@ -606,7 +638,7 @@
       "note": "Madrugada del domingo al lunes",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto (Movistar Plus+)"
+        "DAZN Baloncesto"
       ],
       "top": false
     },
@@ -632,7 +664,7 @@
       "note": "Madrugada del lunes al martes",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto (Movistar Plus+)"
+        "DAZN Baloncesto"
       ],
       "top": false
     },
@@ -646,7 +678,7 @@
       "note": "Madrugada del martes al miércoles",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto (Movistar Plus+)"
+        "DAZN Baloncesto"
       ],
       "top": false
     },
@@ -707,10 +739,10 @@
       "comp": "LaLiga Hypermotion · Aplazado J13",
       "title": "Granada – Tenerife",
       "channels": [
-        "LALIGA TV Hypermotion",
         "DAZN"
       ],
-      "top": true
+      "top": true,
+      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
     },
     {
       "date": "2026-12-09",
@@ -720,10 +752,10 @@
       "comp": "LaLiga Hypermotion · Aplazado J13",
       "title": "Andorra – Mallorca",
       "channels": [
-        "LALIGA TV Hypermotion",
         "DAZN"
       ],
-      "top": false
+      "top": false,
+      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
     },
     {
       "date": "2026-12-09",
@@ -733,10 +765,10 @@
       "comp": "LaLiga Hypermotion",
       "title": "Castellón – Eibar",
       "channels": [
-        "LALIGA TV Hypermotion",
         "DAZN"
       ],
-      "top": false
+      "top": false,
+      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
     },
     {
       "date": "2026-12-11",
@@ -837,10 +869,10 @@
       "comp": "LaLiga Hypermotion · J18",
       "title": "Mallorca – Burgos",
       "channels": [
-        "LALIGA TV Hypermotion",
         "DAZN"
       ],
-      "top": false
+      "top": false,
+      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
     },
     {
       "date": "2026-12-13",
@@ -850,10 +882,10 @@
       "comp": "LaLiga Hypermotion · J18",
       "title": "Córdoba – Castellón",
       "channels": [
-        "LALIGA TV Hypermotion",
         "DAZN"
       ],
-      "top": false
+      "top": false,
+      "note": "También en LALIGA TV Hypermotion; canal exacto por confirmar"
     },
     {
       "date": "2026-12-13",
@@ -888,9 +920,10 @@
       "league": "ciclocross",
       "comp": "Copa del Mundo de ciclocross · Glasgow",
       "title": "Élite femenina",
-      "note": "Tercera prueba de la Copa del Mundo, en Kelvingrove Park (Escocia)",
+      "note": "Tercera prueba de la Copa del Mundo, en Kelvingrove Park (Escocia). Emisión prevista",
       "channels": [
-        "Eurosport / HBO Max (previsto)"
+        "Eurosport",
+        "HBO Max"
       ],
       "top": false
     },
@@ -901,9 +934,10 @@
       "league": "ciclocross",
       "comp": "Copa del Mundo de ciclocross · Glasgow",
       "title": "Élite masculina",
-      "note": "Primera prueba de la Copa del Mundo en Escocia",
+      "note": "Primera prueba de la Copa del Mundo en Escocia. Emisión prevista",
       "channels": [
-        "Eurosport / HBO Max (previsto)"
+        "Eurosport",
+        "HBO Max"
       ],
       "top": true
     }
