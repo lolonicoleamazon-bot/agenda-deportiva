@@ -1,259 +1,6 @@
 {
-  "updated": "2026-12-10T07:55:00+01:00",
+  "updated": "2026-12-11T07:55:00+01:00",
   "events": [
-    {
-      "date": "2026-12-10",
-      "time": "01:30",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Cleveland Cavaliers – Miami Heat",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "13:00",
-      "sport": "padel",
-      "league": "premier-padel",
-      "comp": "Premier Padel Finals · Cuartos",
-      "title": "Josemaría/González – Alonso/Guinart",
-      "channels": [
-        "M+ Deportes",
-        "M+ Vamos",
-        "Red Bull TV"
-      ],
-      "top": false,
-      "note": "Palau Sant Jordi, Barcelona. A continuación: Guerrero/Yanguas – Stupaczuk/Sanz"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "14:00",
-      "sport": "tenis",
-      "league": "atp-wta",
-      "comp": "Next Gen ATP Finals · Fase de grupos",
-      "title": "Next Gen ATP Finals · Sesión de tarde",
-      "channels": [
-        "M+ Deportes 2"
-      ],
-      "top": false,
-      "note": "Dos partidos en Reggio Calabria (Italia), con Martín Landaluce en el torneo"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "17:00",
-      "sport": "padel",
-      "league": "premier-padel",
-      "comp": "Premier Padel Finals · Cuartos",
-      "title": "Araújo/Ortega – Triay/Salazar",
-      "channels": [
-        "M+ Deportes",
-        "Red Bull TV"
-      ],
-      "top": true,
-      "note": "No antes de las 17:00. A continuación: Coello/Tapia – Navarro/Di Nenno"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Olympique de Marsella – Celta",
-      "channels": [
-        "M+ Liga de Campeones",
-        "Movistar Plus+"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J5",
-      "title": "Getafe – Inter Escaldes",
-      "channels": [
-        "M+ Liga de Campeones 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Hapoel Beer Sheva – Juventus",
-      "channels": [
-        "M+ Liga de Campeones 9"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Jagiellonia – Crystal Palace",
-      "channels": [
-        "M+ Liga de Campeones 7"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "19:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J16",
-      "title": "Zalgiris – Baskonia",
-      "channels": [
-        "M+ Baloncesto 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "19:30",
-      "sport": "tenis",
-      "league": "atp-wta",
-      "comp": "Next Gen ATP Finals · Fase de grupos",
-      "title": "Next Gen ATP Finals · Sesión de noche",
-      "channels": [
-        "M+ Deportes 2"
-      ],
-      "top": false,
-      "note": "Dos partidos"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J11",
-      "title": "Río Breogán – Surne Bilbao",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:30",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J16",
-      "title": "Valencia Basket – Estrella Roja",
-      "channels": [
-        "M+ Vamos"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:45",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J16",
-      "title": "Paris Basketball – Real Madrid",
-      "channels": [
-        "M+ Baloncesto"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J11",
-      "title": "UCAM Murcia – Unicaja",
-      "channels": [
-        "DAZN",
-        "M+ Vamos 2",
-        "DAZN Baloncesto 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Real Sociedad – Torreense",
-      "channels": [
-        "M+ Liga de Campeones"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Milan – Sunderland",
-      "channels": [
-        "M+ Liga de Campeones 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Bayer Leverkusen – Beşiktaş",
-      "channels": [
-        "M+ Liga de Campeones 4"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Olympique de Lyon – Union Saint-Gilloise",
-      "channels": [
-        "M+ Liga de Campeones 5"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Europa League · J6",
-      "title": "Bournemouth – Viktoria Plzeň",
-      "channels": [
-        "M+ Liga de Campeones 9"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J5",
-      "title": "Brighton – Mónaco",
-      "channels": [
-        "M+ Liga de Campeones 10"
-      ],
-      "top": false
-    },
     {
       "date": "2026-12-11",
       "time": "01:30",
@@ -293,7 +40,7 @@
         "M+ Deportes 2"
       ],
       "top": false,
-      "note": "Última jornada de la fase de grupos"
+      "note": "Última jornada de la fase de grupos: Kumstat – Basile y Kouame – Sakamoto"
     },
     {
       "date": "2026-12-11",
@@ -320,7 +67,7 @@
         "M+ Deportes 2"
       ],
       "top": false,
-      "note": "Dos partidos"
+      "note": "Landaluce – Cinà y a continuación Blanch – Schwaerzler"
     },
     {
       "date": "2026-12-11",
@@ -532,7 +279,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Gratis en DAZN. El ganador juega la final contra el PSG el miércoles 16"
+      "note": "Estadio Ahmad bin Ali, Catar. El ganador juega la final contra el PSG el miércoles 16"
     },
     {
       "date": "2026-12-12",
@@ -582,10 +329,10 @@
       "comp": "Next Gen ATP Finals · Semifinales",
       "title": "Next Gen ATP Finals · Semifinales",
       "channels": [
-        "Por confirmar"
+        "M+ Deportes 2"
       ],
       "top": false,
-      "note": "Segunda semifinal no antes de las 20:30. En Movistar Plus+ (los días anteriores, en M+ Deportes 2); canal por confirmar"
+      "note": "Segunda semifinal no antes de las 20:30"
     },
     {
       "date": "2026-12-12",
@@ -597,7 +344,8 @@
       "channels": [
         "Teledeporte",
         "RTVE Play",
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": true
     },
@@ -623,6 +371,7 @@
       "title": "UD Las Palmas – Celta B",
       "channels": [
         "LALIGA TV Hypermotion",
+        "LALIGA TV Hypermotion 2",
         "DAZN",
         "Televisión Canaria",
         "TVG",
@@ -666,11 +415,10 @@
       "comp": "Premier Padel Finals · Tercer puesto",
       "title": "Tercer puesto femenino y masculino",
       "channels": [
-        "M+ Deportes",
         "Red Bull TV"
       ],
       "top": false,
-      "note": "Femenino a las 11:00; masculino no antes de las 13:00"
+      "note": "Femenino a las 11:00; masculino no antes de las 13:00. Movistar Plus+ aún no lo anuncia en su guía"
     },
     {
       "date": "2026-12-13",
@@ -695,7 +443,8 @@
       "comp": "Liga Endesa · J12",
       "title": "Surne Bilbao – Casademont Zaragoza",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "Aragón TV"
       ],
       "top": false
     },
@@ -708,7 +457,8 @@
       "title": "Real Sociedad – Atlético de Madrid",
       "channels": [
         "Movistar Plus+",
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": true
     },
@@ -734,6 +484,7 @@
       "title": "Leyma Coruña – Baskonia",
       "channels": [
         "DAZN",
+        "DAZN Baloncesto 2",
         "M+ Vamos"
       ],
       "top": false,
@@ -754,7 +505,7 @@
     },
     {
       "date": "2026-12-13",
-      "time": "13:30",
+      "time": "13:40",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "Copa del Mundo de ciclocross · Glasgow",
@@ -763,7 +514,7 @@
         "HBO Max"
       ],
       "top": false,
-      "note": "Salida a las 13:40 en Kelvingrove Park. También prevista en un canal de Eurosport; número por confirmar"
+      "note": "Salida a las 13:40 en Kelvingrove Park. Eurosport 2 la emite en diferido a las 16:30"
     },
     {
       "date": "2026-12-13",
@@ -806,16 +557,17 @@
     },
     {
       "date": "2026-12-13",
-      "time": "15:00",
+      "time": "15:10",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "Copa del Mundo de ciclocross · Glasgow",
       "title": "Élite masculina",
       "channels": [
+        "Eurosport 2",
         "HBO Max"
       ],
       "top": true,
-      "note": "Salida a las 15:10. También prevista en un canal de Eurosport; número por confirmar"
+      "note": "Salida a las 15:10 en Kelvingrove Park"
     },
     {
       "date": "2026-12-13",
@@ -839,12 +591,11 @@
       "comp": "Premier Padel Finals · Finales",
       "title": "Final femenina y final masculina",
       "channels": [
-        "M+ Deportes",
         "M+ Vamos",
         "Red Bull TV"
       ],
       "top": true,
-      "note": "Final femenina no antes de las 16:00; a continuación la masculina, último partido de la temporada"
+      "note": "Final femenina no antes de las 16:00 y masculina hacia las 18:00, último partido de la temporada. Prevista también en M+ Deportes"
     },
     {
       "date": "2026-12-13",
@@ -884,6 +635,32 @@
         "DAZN Baloncesto"
       ],
       "top": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "sport": "futbol",
+      "league": "otros",
+      "comp": "Mundial Sub-17 · Final",
+      "title": "España – Italia",
+      "channels": [
+        "Teledeporte"
+      ],
+      "top": true,
+      "note": "Estadio Ahmad bin Ali, Catar. También gratis en RTVE Play"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "sport": "tenis",
+      "league": "atp-wta",
+      "comp": "Next Gen ATP Finals · Final",
+      "title": "Next Gen ATP Finals · Final",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "No antes de las 17:00 según la ATP; alguna guía la adelanta a las 15:00. En Movistar Plus+ (los días anteriores, en M+ Deportes 2); canal por confirmar"
     },
     {
       "date": "2026-12-13",
@@ -999,6 +776,7 @@
       "title": "San Pablo Burgos – Barça",
       "channels": [
         "DAZN",
+        "DAZN Baloncesto",
         "Movistar Plus+"
       ],
       "top": true
@@ -1015,19 +793,6 @@
         "DAZN 1"
       ],
       "top": true
-    },
-    {
-      "date": "2026-12-13",
-      "time": "20:00",
-      "sport": "tenis",
-      "league": "atp-wta",
-      "comp": "Next Gen ATP Finals · Final",
-      "title": "Next Gen ATP Finals · Final",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "Hora oficial de la ATP; algunas fuentes la adelantan. En Movistar Plus+; canal por confirmar"
     },
     {
       "date": "2026-12-13",
@@ -1079,6 +844,19 @@
         "Prime Video"
       ],
       "top": false
+    },
+    {
+      "date": "2026-12-14",
+      "time": "00:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Chicago Bulls – Houston Rockets",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Medianoche del domingo al lunes"
     },
     {
       "date": "2026-12-14",
@@ -1140,10 +918,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Zamora – Real Betis",
       "channels": [
-        "Por confirmar"
+        "M+ LaLiga 2"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-15",
@@ -1153,10 +930,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "CE Europa – Málaga",
       "channels": [
-        "Por confirmar"
+        "M+ Liga de Campeones 2"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-15",
@@ -1178,10 +954,9 @@
       "comp": "Euroliga · J17",
       "title": "Real Madrid – Bayern de Múnich",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto"
       ],
-      "top": true,
-      "note": "En Movistar Plus+, previsiblemente en un canal de M+ Baloncesto; número por confirmar"
+      "top": true
     },
     {
       "date": "2026-12-15",
@@ -1209,7 +984,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "note": "En un canal de Movistar Plus+; canal por confirmar"
     },
     {
       "date": "2026-12-15",
@@ -1219,10 +994,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Cartagena – Sevilla",
       "channels": [
-        "Por confirmar"
+        "M+ LaLiga"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -1248,7 +1022,7 @@
         "DAZN"
       ],
       "top": true,
-      "note": "Estadio Ahmad bin Ali, Catar. Gratis en DAZN. Rival: Palmeiras o Mamelodi Sundowns"
+      "note": "Estadio Ahmad bin Ali, Catar. Rival: Palmeiras o Mamelodi Sundowns"
     },
     {
       "date": "2026-12-16",
@@ -1258,10 +1032,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Girona – Alavés",
       "channels": [
-        "Por confirmar"
+        "M+ Liga de Campeones 2"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -1271,10 +1044,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Castellón – Albacete",
       "channels": [
-        "Por confirmar"
+        "M+ LaLiga 4"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -1287,7 +1059,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "note": "En un canal de Movistar Plus+; canal por confirmar"
     },
     {
       "date": "2026-12-16",
@@ -1297,7 +1069,8 @@
       "comp": "Euroliga · J17",
       "title": "Baskonia – Barça",
       "channels": [
-        "Movistar Plus+"
+        "Movistar Plus+",
+        "M+ Baloncesto"
       ],
       "top": true
     },
@@ -1309,10 +1082,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Mirandés – Deportivo",
       "channels": [
-        "Por confirmar"
+        "M+ LaLiga 3"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -1322,10 +1094,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Arosa – Atlético de Madrid",
       "channels": [
-        "Por confirmar"
+        "M+ LaLiga"
       ],
-      "top": true,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": true
     },
     {
       "date": "2026-12-16",
@@ -1335,10 +1106,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Rayo Majadahonda – Osasuna",
       "channels": [
-        "Por confirmar"
+        "M+ Liga de Campeones 3"
       ],
-      "top": false,
-      "note": "Hora de la RFEF; algunas guías dan las 20:00. En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -1348,10 +1118,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Sant Andreu – Valencia",
       "channels": [
-        "Por confirmar"
+        "M+ LaLiga 2"
       ],
-      "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -1361,7 +1130,8 @@
       "comp": "Champions League femenina · J6",
       "title": "Bayern de Múnich – FC Barcelona",
       "channels": [
-        "Disney+"
+        "Disney+",
+        "TV3"
       ],
       "top": true
     },
@@ -1376,19 +1146,6 @@
         "Disney+"
       ],
       "top": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "01:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Boston Celtics – Washington Wizards",
-      "channels": [
-        "DAZN"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
     },
     {
       "date": "2026-12-17",
@@ -1414,7 +1171,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "note": "En un canal de Movistar Plus+; canal por confirmar"
     },
     {
       "date": "2026-12-17",
@@ -1427,7 +1184,7 @@
         "Por confirmar"
       ],
       "top": true,
-      "note": "En el Estadi Nacional de Andorra la Vella. En Movistar Plus+; canal por confirmar"
+      "note": "En un canal de Movistar Plus+; canal por confirmar"
     },
     {
       "date": "2026-12-17",
@@ -1437,6 +1194,7 @@
       "comp": "Euroliga · J18",
       "title": "Real Madrid – Valencia Basket",
       "channels": [
+        "M+ Baloncesto",
         "M+ Vamos"
       ],
       "top": true
@@ -1452,7 +1210,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En Movistar Plus+; canal por confirmar"
+      "note": "En un canal de Movistar Plus+; canal por confirmar"
     },
     {
       "date": "2026-12-17",
@@ -1474,13 +1232,72 @@
       "comp": "Conference League · J6",
       "title": "Ajax – Getafe",
       "channels": [
+        "M+ Vamos 2",
         "M+ Liga de Campeones"
       ],
+      "top": false
+    },
+    {
+      "date": "2026-12-18",
+      "time": "01:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Philadelphia 76ers – Dallas Mavericks",
+      "channels": [
+        "DAZN"
+      ],
       "top": false,
-      "note": "Canal previsto"
+      "note": "Madrugada del jueves al viernes"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "03:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Denver Nuggets – Atlanta Hawks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del jueves al viernes"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J18",
+      "title": "Baskonia – Paris Basketball",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En un canal de Movistar Plus+; canal por confirmar"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:45",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J18",
+      "title": "Barça – Virtus Bolonia",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": true,
+      "note": "En un canal de Movistar Plus+; canal por confirmar. Alguna página de Movistar lo da a las 20:30"
     }
   ],
   "horizon": [
+    {
+      "when": "19 dic 2026–3 ene 2027",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "title": "Copa del Mundo de ciclocross · Bloque de Navidad",
+      "note": "Amberes (19), Koksijde (20), Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero)."
+    },
     {
       "when": "1–10 ene 2027",
       "sport": "tenis",
