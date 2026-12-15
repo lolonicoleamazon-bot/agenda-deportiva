@@ -1,45 +1,6 @@
 {
-  "updated": "2026-12-14T07:50:00+01:00",
+  "updated": "2026-12-15T07:53:00+01:00",
   "events": [
-    {
-      "date": "2026-12-14",
-      "time": "20:30",
-      "sport": "futbol",
-      "league": "segunda",
-      "comp": "LaLiga Hypermotion · J18",
-      "title": "Eldense – Andorra",
-      "channels": [
-        "LALIGA TV Hypermotion",
-        "DAZN"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-14",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "laliga",
-      "comp": "LaLiga EA Sports · J16",
-      "title": "Espanyol – Celta",
-      "channels": [
-        "DAZN LaLiga",
-        "DAZN"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-14",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "premier",
-      "comp": "Premier League · J15",
-      "title": "Hull City – Tottenham",
-      "channels": [
-        "DAZN",
-        "DAZN 1"
-      ],
-      "top": false
-    },
     {
       "date": "2026-12-15",
       "time": "01:00",
@@ -113,7 +74,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal de Movistar Plus+; número por confirmar (ni la RFEF, ni las guías, ni la programación de Movistar lo asignan aún)"
+      "note": "En un canal de Movistar Plus+; número por confirmar (la RFEF y casi todas las guías solo dicen «Movistar Plus+»; una guía lo sitúa en M+ Liga de Campeones, pero ninguna otra fuente lo confirma)"
     },
     {
       "date": "2026-12-15",
@@ -204,7 +165,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal de Movistar Plus+; número por confirmar (ni la RFEF, ni las guías, ni la programación de Movistar lo asignan aún)"
+      "note": "En un canal de Movistar Plus+; número por confirmar (la RFEF y casi todas las guías solo dicen «Movistar Plus+»; una guía lo sitúa en M+ Liga de Campeones, pero ninguna otra fuente lo confirma)"
     },
     {
       "date": "2026-12-16",
@@ -442,6 +403,18 @@
     {
       "date": "2026-12-18",
       "time": "20:30",
+      "sport": "futbol",
+      "league": "femenino",
+      "comp": "Copa de la Reina · Octavos",
+      "title": "Badalona Women – Sevilla",
+      "channels": [
+        "Esport3"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
       "sport": "baloncesto",
       "league": "euroliga",
       "comp": "Euroliga · J18",
@@ -480,20 +453,6 @@
     {
       "date": "2026-12-19",
       "time": "13:30",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "Copa del Mundo de ciclocross · Amberes",
-      "title": "Élite femenina",
-      "channels": [
-        "HBO Max",
-        "RTVE Play"
-      ],
-      "top": false,
-      "note": "Salida a las 13:40; HBO Max conecta a las 13:30. Teledeporte por confirmar (su guía aún no está publicada)"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "13:30",
       "sport": "futbol",
       "league": "premier",
       "comp": "Premier League · J16",
@@ -503,6 +462,20 @@
       ],
       "top": false,
       "note": "Canal numerado de DAZN por confirmar"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "13:30",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Copa del Mundo de ciclocross · Amberes",
+      "title": "Élite femenina",
+      "channels": [
+        "HBO Max",
+        "RTVE Play"
+      ],
+      "top": false,
+      "note": "Salida a las 13:40; HBO Max conecta a las 13:30. Teledeporte por confirmar (RTVE aún no ha repartido las carreras entre Teledeporte y RTVE Play)"
     },
     {
       "date": "2026-12-19",
@@ -543,7 +516,7 @@
         "RTVE Play"
       ],
       "top": true,
-      "note": "Salida a las 15:10; HBO Max conecta a las 15:00. Teledeporte por confirmar (su guía aún no está publicada)"
+      "note": "Salida a las 15:10; HBO Max conecta a las 15:00. Teledeporte por confirmar (RTVE aún no ha repartido las carreras entre Teledeporte y RTVE Play)"
     },
     {
       "date": "2026-12-19",
@@ -618,11 +591,10 @@
       "comp": "Premier League · J16",
       "title": "Liverpool – Tottenham",
       "channels": [
-        "DAZN",
-        "Movistar Plus+"
+        "DAZN"
       ],
       "top": true,
-      "note": "Es el partido de la jornada de Movistar Plus+ (programa desde las 18:20). Canal numerado de DAZN por confirmar"
+      "note": "Canal numerado de DAZN por confirmar"
     },
     {
       "date": "2026-12-19",
@@ -652,6 +624,20 @@
     },
     {
       "date": "2026-12-19",
+      "time": "19:00",
+      "sport": "futbol",
+      "league": "femenino",
+      "comp": "Copa de la Reina · Octavos",
+      "title": "CD Argual – Real Madrid",
+      "channels": [
+        "Teledeporte",
+        "RTVE Play"
+      ],
+      "top": true,
+      "note": "Estadio Municipal de Aceró, Los Llanos de Aridane (La Palma)"
+    },
+    {
+      "date": "2026-12-19",
       "time": "19:30",
       "sport": "baloncesto",
       "league": "acb",
@@ -660,19 +646,6 @@
       "channels": [
         "DAZN",
         "M+ Vamos"
-      ],
-      "top": false,
-      "note": "Dial de DAZN por confirmar"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "21:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J13",
-      "title": "iLERNA Lleida – Río Breogán",
-      "channels": [
-        "DAZN"
       ],
       "top": false,
       "note": "Dial de DAZN por confirmar"
@@ -701,6 +674,19 @@
         "M+ LaLiga"
       ],
       "top": true
+    },
+    {
+      "date": "2026-12-19",
+      "time": "21:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J13",
+      "title": "iLERNA Lleida – Río Breogán",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Dial de DAZN por confirmar"
     },
     {
       "date": "2026-12-20",
@@ -771,6 +757,18 @@
     },
     {
       "date": "2026-12-20",
+      "time": "13:00",
+      "sport": "futbol",
+      "league": "femenino",
+      "comp": "Copa de la Reina · Octavos",
+      "title": "Eibar – Costa Adeje Tenerife",
+      "channels": [
+        "Televisión Canaria"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-20",
       "time": "13:30",
       "sport": "ciclismo",
       "league": "ciclocross",
@@ -781,7 +779,7 @@
         "RTVE Play"
       ],
       "top": false,
-      "note": "Salida a las 13:40; HBO Max conecta a las 13:30. Teledeporte por confirmar (su guía aún no está publicada)"
+      "note": "Salida a las 13:40; HBO Max conecta a las 13:30. Teledeporte por confirmar (RTVE aún no ha repartido las carreras entre Teledeporte y RTVE Play)"
     },
     {
       "date": "2026-12-20",
@@ -823,7 +821,7 @@
         "RTVE Play"
       ],
       "top": true,
-      "note": "Salida a las 15:10; HBO Max conecta a las 15:00. Teledeporte por confirmar (su guía aún no está publicada)"
+      "note": "Salida a las 15:10; HBO Max conecta a las 15:00. Teledeporte por confirmar (RTVE aún no ha repartido las carreras entre Teledeporte y RTVE Play)"
     },
     {
       "date": "2026-12-20",
@@ -875,7 +873,7 @@
         "DAZN"
       ],
       "top": true,
-      "note": "Canal numerado de DAZN por confirmar. Algunas guías lo dan también en M+ Vamos y M+ Liga de Campeones, pero la programación de Movistar Plus+ no lo anuncia: por confirmar"
+      "note": "Canal numerado de DAZN por confirmar. Alguna guía lo da también en M+ Liga de Campeones y M+ Vamos, pero no lo confirma una segunda fuente fiable: por confirmar"
     },
     {
       "date": "2026-12-20",
@@ -942,6 +940,19 @@
       ],
       "top": true,
       "note": "Dial de DAZN por confirmar"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20:00",
+      "sport": "futbol",
+      "league": "femenino",
+      "comp": "Copa de la Reina · Octavos",
+      "title": "Logroño United – FC Barcelona",
+      "channels": [
+        "Teledeporte",
+        "RTVE Play"
+      ],
+      "top": true
     },
     {
       "date": "2026-12-20",
@@ -1032,6 +1043,44 @@
       ],
       "top": false,
       "note": "Canal numerado de DAZN por confirmar"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "13:40",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "X²O Trofee · Hofstade",
+      "title": "Élite femenina y masculina",
+      "channels": [
+        "HBO Max"
+      ],
+      "top": false,
+      "note": "Carreras a las 13:40 y a las 14:55, según HBO Max"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "ASVEL – Barça",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": true,
+      "note": "En un canal de Movistar Plus+ (tiene todos los partidos de los equipos españoles); número por confirmar"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Virtus Bolonia – Real Madrid",
+      "channels": [
+        "M+ Vamos"
+      ],
+      "top": true
     }
   ],
   "horizon": [
@@ -1040,7 +1089,7 @@
       "sport": "ciclismo",
       "league": "ciclocross",
       "title": "Copa del Mundo de ciclocross · Bloque de Navidad",
-      "note": "Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero). Entre medias, X²O en Hofstade (22) y Loenhout (23), Superprestige en Heusden-Zolder (25), Diegem (30) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
+      "note": "Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero). Entre medias, X²O en Loenhout (23), Superprestige en Heusden-Zolder (25), Diegem (30) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
     },
     {
       "when": "1–10 ene 2027",
