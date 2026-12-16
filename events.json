@@ -1,108 +1,6 @@
 {
-  "updated": "2026-12-15T07:53:00+01:00",
+  "updated": "2026-12-16T07:48:00+01:00",
   "events": [
-    {
-      "date": "2026-12-15",
-      "time": "01:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Orlando Magic – Philadelphia 76ers",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false,
-      "note": "Madrugada del lunes al martes"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "19:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "CE Europa – Málaga",
-      "channels": [
-        "M+ Liga de Campeones 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-15",
-      "time": "19:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Zamora – Real Betis",
-      "channels": [
-        "M+ LaLiga 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-15",
-      "time": "20:30",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J17",
-      "title": "Valencia Basket – Dubai Basketball",
-      "channels": [
-        "M+ Vamos"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-15",
-      "time": "20:45",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J17",
-      "title": "Real Madrid – Bayern de Múnich",
-      "channels": [
-        "M+ Baloncesto"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-15",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Antequera – Villarreal",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de Movistar Plus+; número por confirmar (la RFEF y casi todas las guías solo dicen «Movistar Plus+»; una guía lo sitúa en M+ Liga de Campeones, pero ninguna otra fuente lo confirma)"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Cartagena – Sevilla",
-      "channels": [
-        "M+ LaLiga"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-15",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Real Zaragoza – FC Barcelona",
-      "channels": [
-        "La 1",
-        "RTVE Play",
-        "TV3"
-      ],
-      "top": true,
-      "note": "En abierto"
-    },
     {
       "date": "2026-12-16",
       "time": "02:00",
@@ -162,10 +60,9 @@
       "comp": "Copa del Rey · Dieciseisavos",
       "title": "Reus FC Reddis – Real Sociedad",
       "channels": [
-        "Por confirmar"
+        "M+ Liga de Campeones"
       ],
-      "top": false,
-      "note": "En un canal de Movistar Plus+; número por confirmar (la RFEF y casi todas las guías solo dicen «Movistar Plus+»; una guía lo sitúa en M+ Liga de Campeones, pero ninguna otra fuente lo confirma)"
+      "top": false
     },
     {
       "date": "2026-12-16",
@@ -402,6 +299,19 @@
     },
     {
       "date": "2026-12-18",
+      "time": "03:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Denver Nuggets – Atlanta Hawks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del jueves al viernes"
+    },
+    {
+      "date": "2026-12-18",
       "time": "20:30",
       "sport": "futbol",
       "league": "femenino",
@@ -439,7 +349,7 @@
     },
     {
       "date": "2026-12-19",
-      "time": "01:00",
+      "time": "02:00",
       "sport": "baloncesto",
       "league": "nba",
       "comp": "NBA · Temporada regular",
@@ -581,7 +491,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar"
+      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar (una guía lo sitúa en LALIGA TV Hypermotion, pero ninguna otra fuente lo confirma)"
     },
     {
       "date": "2026-12-19",
@@ -620,7 +530,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar"
+      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar (una guía lo sitúa en LALIGA TV Hypermotion 2, pero ninguna otra fuente lo confirma)"
     },
     {
       "date": "2026-12-19",
@@ -899,7 +809,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar"
+      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar (una guía lo sitúa en LALIGA TV Hypermotion 2, pero ninguna otra fuente lo confirma)"
     },
     {
       "date": "2026-12-20",
@@ -926,7 +836,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar"
+      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar (una guía lo sitúa en LALIGA TV Hypermotion, pero ninguna otra fuente lo confirma)"
     },
     {
       "date": "2026-12-20",
@@ -994,6 +904,19 @@
     },
     {
       "date": "2026-12-21",
+      "time": "00:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Miami Heat – Sacramento Kings",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Medianoche del domingo al lunes"
+    },
+    {
+      "date": "2026-12-21",
       "time": "01:00",
       "sport": "baloncesto",
       "league": "nba",
@@ -1046,6 +969,19 @@
     },
     {
       "date": "2026-12-22",
+      "time": "01:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Cleveland Cavaliers – New York Knicks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del lunes al martes"
+    },
+    {
+      "date": "2026-12-22",
       "time": "13:40",
       "sport": "ciclismo",
       "league": "ciclocross",
@@ -1081,6 +1017,58 @@
         "M+ Vamos"
       ],
       "top": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "04:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Golden State Warriors – Dallas Mavericks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del martes al miércoles"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "13:45",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "X²O Trofee · Loenhout (Azencross)",
+      "title": "Élite femenina y masculina",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Salidas a las 13:45 (élite femenina) y a las 15:00 (élite masculina). Emisión en España por confirmar (la prueba anterior del X²O, en Hofstade, la da HBO Max)"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "19:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Žalgiris Kaunas – Valencia Basket",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En un canal de Movistar Plus+ (tiene todos los partidos de los equipos españoles); número por confirmar"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Estrella Roja – Baskonia",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En un canal de Movistar Plus+ (tiene todos los partidos de los equipos españoles); número por confirmar"
     }
   ],
   "horizon": [
@@ -1089,7 +1077,7 @@
       "sport": "ciclismo",
       "league": "ciclocross",
       "title": "Copa del Mundo de ciclocross · Bloque de Navidad",
-      "note": "Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero). Entre medias, X²O en Loenhout (23), Superprestige en Heusden-Zolder (25), Diegem (30) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
+      "note": "Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero). Entre medias, Superprestige en Heusden-Zolder (25), Diegem (30) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
     },
     {
       "when": "1–10 ene 2027",
@@ -1125,6 +1113,13 @@
       "league": "ciclismo-otras",
       "title": "Tour Down Under",
       "note": "Abre el WorldTour en Australia; se corre de madrugada en España."
+    },
+    {
+      "when": "21–24 ene 2027",
+      "sport": "padel",
+      "league": "premier-padel",
+      "title": "GENERALI Hexagon Cup · Madrid",
+      "note": "Caja Mágica. Torneo por equipos de la FIP; la temporada 2026 de Premier Padel acabó con las Finals de Barcelona y el calendario de 2027 aún no está publicado."
     },
     {
       "when": "23–24 ene 2027",
