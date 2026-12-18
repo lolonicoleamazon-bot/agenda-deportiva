@@ -1,359 +1,6 @@
 {
-  "updated": "2026-12-17T18:04:00+01:00",
+  "updated": "2026-12-18T07:57:00+01:00",
   "events": [
-    {
-      "date": "2026-12-17",
-      "time": "01:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Boston Celtics – Washington Wizards",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "03:30",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Minnesota Timberwolves – Los Angeles Lakers",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "16:55",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "HG Cross · Mol (Zilvermeercross)",
-      "title": "Élite femenina y masculina",
-      "channels": [
-        "HBO Max",
-        "Eurosport 2"
-      ],
-      "top": false,
-      "note": "Salidas a las 17:00 (élite femenina) y a las 18:40 (élite masculina); emisión desde las 16:55 y las 18:35"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "19:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Andorra – Tenerife",
-      "channels": [
-        "M+ LaLiga 4"
-      ],
-      "top": true,
-      "note": "Estadi Nacional de Andorra la Vella."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "19:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Cádiz – Sporting de Gijón",
-      "channels": [
-        "M+ LaLiga 3"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "20:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J18",
-      "title": "Fenerbahçe – Maccabi Tel Aviv",
-      "channels": [
-        "M+ Baloncesto 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "20:45",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J18",
-      "title": "Real Madrid – Valencia Basket",
-      "channels": [
-        "M+ Vamos",
-        "M+ Baloncesto"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Ajax – Getafe",
-      "channels": [
-        "M+ Liga de Campeones",
-        "M+ Vamos 2"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3 (salta entre los 18 partidos de las 21:00)"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Atalanta – Mjällby",
-      "channels": [
-        "M+ Liga de Campeones 4"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Borac Banja Luka – Riga FC",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de M+ Liga de Campeones; una guía lo sitúa en M+ Liga de Campeones 19, pero la guía de Movistar Plus+ aún no lo muestra: número por confirmar. El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Braga – Egnatia",
-      "channels": [
-        "M+ Liga de Campeones 9"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "CSKA Sofía – Thun",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de M+ Liga de Campeones; una guía lo sitúa en M+ Liga de Campeones 15, pero la guía de Movistar Plus+ aún no lo muestra: número por confirmar. El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Estrella Roja – Trabzonspor",
-      "channels": [
-        "M+ Liga de Campeones 8"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Gante – Brann",
-      "channels": [
-        "M+ Liga de Campeones 11"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Granada – Athletic Club",
-      "channels": [
-        "M+ LaLiga 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Inter Club d'Escaldes – AGF",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de M+ Liga de Campeones; una guía lo sitúa en M+ Liga de Campeones 17, pero la guía de Movistar Plus+ aún no lo muestra: número por confirmar. El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Jablonec – Iberia 1999",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de M+ Liga de Campeones; una guía lo sitúa en M+ Liga de Campeones 18, pero la guía de Movistar Plus+ aún no lo muestra: número por confirmar. El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Kauno Žalgiris – Friburgo",
-      "channels": [
-        "M+ Liga de Campeones 6"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Lugano – Sint-Truiden",
-      "channels": [
-        "M+ Liga de Campeones 12"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Midtjylland – Hajduk Split",
-      "channels": [
-        "M+ Liga de Campeones 10"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Mónaco – Lincoln Red Imps",
-      "channels": [
-        "M+ Liga de Campeones 5"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Nordsjælland – KuPS",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de M+ Liga de Campeones; una guía lo sitúa en M+ Liga de Campeones 16, pero la guía de Movistar Plus+ aún no lo muestra: número por confirmar. El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Pafos – Hearts",
-      "channels": [
-        "M+ Liga de Campeones 13"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Panathinaikos – Brighton",
-      "channels": [
-        "M+ Liga de Campeones 2"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "copa",
-      "comp": "Copa del Rey · Dieciseisavos",
-      "title": "Real Ávila – Real Madrid",
-      "channels": [
-        "Movistar Plus+",
-        "M+ LaLiga"
-      ],
-      "top": true,
-      "note": "Estadio Municipal Adolfo Suárez (Ávila)"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Twente – Kairat Almaty",
-      "channels": [
-        "Por confirmar"
-      ],
-      "top": false,
-      "note": "En un canal de M+ Liga de Campeones; una guía lo sitúa en M+ Liga de Campeones 14, pero la guía de Movistar Plus+ aún no lo muestra: número por confirmar. El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "europa",
-      "comp": "Conference League · J6",
-      "title": "Universitatea Craiova – Copenhague",
-      "channels": [
-        "M+ Liga de Campeones 7"
-      ],
-      "top": false,
-      "note": "El multi de la Conference de esa noche va en M+ Liga de Campeones 3"
-    },
     {
       "date": "2026-12-18",
       "time": "01:00",
@@ -370,16 +17,15 @@
     },
     {
       "date": "2026-12-18",
-      "time": "03:00",
+      "time": "18:30",
       "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Denver Nuggets – Atlanta Hawks",
+      "league": "euroliga",
+      "comp": "Euroliga · J18",
+      "title": "Anadolu Efes – Olimpia Milán",
       "channels": [
-        "DAZN"
+        "M+ Baloncesto 4"
       ],
-      "top": false,
-      "note": "Madrugada del jueves al viernes. Solo en la app de DAZN"
+      "top": false
     },
     {
       "date": "2026-12-18",
@@ -390,6 +36,18 @@
       "title": "Olympiacos – Partizan",
       "channels": [
         "M+ Baloncesto 3"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J18",
+      "title": "Bayern Múnich – Panathinaikos",
+      "channels": [
+        "M+ Baloncesto 5"
       ],
       "top": false
     },
@@ -416,6 +74,19 @@
         "M+ Baloncesto 2"
       ],
       "top": false
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J18",
+      "title": "Estrella Roja – Besiktas",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "La guía de Movistar Plus+ lo programa en M+ Baloncesto 4, a continuación del Anadolu Efes – Olimpia Milán (18:30)"
     },
     {
       "date": "2026-12-18",
@@ -570,7 +241,8 @@
       "comp": "LaLiga EA Sports · J17",
       "title": "Valencia – Espanyol",
       "channels": [
-        "M+ LaLiga"
+        "M+ LaLiga",
+        "M+ LaLiga 3"
       ],
       "top": false
     },
@@ -585,7 +257,7 @@
         "M+ Liga de Campeones 2"
       ],
       "top": false,
-      "note": "En Kuwait (estadio Jaber Al-Ahmad). Movistar Plus+ lo emite desde las 16:50; otra guía da las 18:00: hora de inicio por confirmar"
+      "note": "En Kuwait (estadio Jaber Al-Ahmad). Movistar Plus+ lo emite desde las 16:50"
     },
     {
       "date": "2026-12-19",
@@ -691,6 +363,7 @@
       "title": "Almería – Real Valladolid",
       "channels": [
         "LALIGA TV Hypermotion",
+        "LALIGA TV Hypermotion 2",
         "DAZN"
       ],
       "top": false
@@ -703,7 +376,8 @@
       "comp": "LaLiga EA Sports · J17",
       "title": "FC Barcelona – Real Sociedad",
       "channels": [
-        "M+ LaLiga"
+        "M+ LaLiga",
+        "M+ LaLiga 3"
       ],
       "top": true
     },
@@ -799,7 +473,7 @@
       "channels": [
         "Televisión Canaria"
       ],
-      "top": false
+      "top": true
     },
     {
       "date": "2026-12-20",
@@ -904,7 +578,8 @@
       "comp": "LaLiga EA Sports · J17",
       "title": "Celta – Atlético de Madrid",
       "channels": [
-        "M+ LaLiga",
+        "M+ LaLiga 2",
+        "M+ LaLiga 3",
         "Movistar Plus+"
       ],
       "top": true
@@ -970,7 +645,8 @@
       "comp": "LaLiga EA Sports · J17",
       "title": "Alavés – Elche",
       "channels": [
-        "M+ LaLiga"
+        "M+ LaLiga 2",
+        "M+ LaLiga 3"
       ],
       "top": false
     },
@@ -1049,6 +725,7 @@
       "title": "Castellón – Granada",
       "channels": [
         "LALIGA TV Hypermotion",
+        "LALIGA TV Hypermotion 2",
         "DAZN"
       ],
       "top": false
@@ -1141,11 +818,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Cleveland Cavaliers – New York Knicks",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
+        "DAZN"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes"
+      "note": "Madrugada del lunes al martes. Solo en la app de DAZN"
     },
     {
       "date": "2026-12-22",
@@ -1163,6 +839,30 @@
     },
     {
       "date": "2026-12-22",
+      "time": "18:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Besiktas – Fenerbahçe",
+      "channels": [
+        "M+ Vamos 3"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-22",
+      "time": "19:45",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Hapoel Tel Aviv – Partizan",
+      "channels": [
+        "M+ Baloncesto 5"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-22",
       "time": "20:00",
       "sport": "baloncesto",
       "league": "euroliga",
@@ -1172,6 +872,18 @@
         "M+ Baloncesto 2"
       ],
       "top": true
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Bayern Múnich – Olympiacos",
+      "channels": [
+        "M+ Baloncesto 4"
+      ],
+      "top": false
     },
     {
       "date": "2026-12-22",
@@ -1194,10 +906,11 @@
       "comp": "Supercopa de Italia · Final",
       "title": "Inter – Lazio",
       "channels": [
-        "Por confirmar"
+        "DAZN",
+        "DAZN 1"
       ],
-      "top": false,
-      "note": "En San Siro (Milán). Una guía lo da en DAZN, sin confirmar; Movistar Plus+ no lo emite"
+      "top": true,
+      "note": "A partido único en San Siro (Milán)"
     },
     {
       "date": "2026-12-23",
@@ -1207,11 +920,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Golden State Warriors – Dallas Mavericks",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
+        "DAZN"
       ],
       "top": false,
-      "note": "Madrugada del martes al miércoles"
+      "note": "Madrugada del martes al miércoles. Solo en la app de DAZN"
     },
     {
       "date": "2026-12-23",
@@ -1234,10 +946,23 @@
       "comp": "Supercopa de Arabia Saudí · Final",
       "title": "Al-Qadsiah o Al-Ahli – Al-Nassr o Al-Kholood",
       "channels": [
-        "M+ Liga de Campeones"
+        "M+ Liga de Campeones",
+        "M+ Vamos 2"
       ],
-      "top": false,
+      "top": true,
       "note": "En Kuwait (estadio Jaber Al-Ahmad). Movistar Plus+ la emite desde las 16:55"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "17:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Dubai Basketball – Panathinaikos",
+      "channels": [
+        "M+ Baloncesto 3"
+      ],
+      "top": false
     },
     {
       "date": "2026-12-23",
@@ -1265,6 +990,30 @@
       "top": false
     },
     {
+      "date": "2026-12-23",
+      "time": "20:05",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Maccabi Tel Aviv – Anadolu Efes",
+      "channels": [
+        "M+ Baloncesto 3"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-23",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J19",
+      "title": "Olimpia Milán – Paris Basketball",
+      "channels": [
+        "M+ Baloncesto 4"
+      ],
+      "top": false
+    },
+    {
       "date": "2026-12-24",
       "time": "04:00",
       "sport": "baloncesto",
@@ -1276,6 +1025,58 @@
       ],
       "top": false,
       "note": "Madrugada del miércoles al jueves. Emisión en Prime Video según una sola guía; pendiente de confirmar"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:40",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Superprestige · Heusden-Zolder",
+      "title": "Élite femenina y masculina",
+      "channels": [
+        "HBO Max"
+      ],
+      "top": false,
+      "note": "Primera vez que se corre el día de Navidad. Salidas a las 13:40 (élite femenina) y a las 15:10 (élite masculina); emisión prevista en HBO Max, hora de conexión por confirmar"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Día de Navidad",
+      "title": "New York Knicks – San Antonio Spurs",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Día de Navidad"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Día de Navidad",
+      "title": "Boston Celtics – Miami Heat",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Día de Navidad"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Día de Navidad",
+      "title": "Los Angeles Lakers – Philadelphia 76ers",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Día de Navidad. La jornada sigue de madrugada con Minnesota Timberwolves – Oklahoma City Thunder (02:00) y Golden State Warriors – Denver Nuggets (04:30)"
     }
   ],
   "horizon": [
@@ -1284,7 +1085,7 @@
       "sport": "ciclismo",
       "league": "ciclocross",
       "title": "Copa del Mundo de ciclocross · Bloque de Navidad",
-      "note": "Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero). Entre medias, Superprestige en Heusden-Zolder (25), Diegem (30) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
+      "note": "Gavere (26), Namur (27), Besançon (29) y Zonhoven (3 de enero). Entre medias, Superprestige en Diegem (30) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
     },
     {
       "when": "1–10 ene 2027",
