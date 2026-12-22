@@ -1,61 +1,6 @@
 {
-  "updated": "2026-12-21T07:47:00+01:00",
+  "updated": "2026-12-22T07:48:00+01:00",
   "events": [
-    {
-      "date": "2026-12-21",
-      "time": "01:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Atlanta Hawks – Oklahoma City Thunder",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2"
-      ],
-      "top": false,
-      "note": "Madrugada del domingo al lunes"
-    },
-    {
-      "date": "2026-12-21",
-      "time": "20:30",
-      "sport": "futbol",
-      "league": "segunda",
-      "comp": "LaLiga Hypermotion · J19",
-      "title": "Celta Fortuna – Eldense",
-      "channels": [
-        "LALIGA TV Hypermotion",
-        "DAZN"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-21",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "laliga",
-      "comp": "LaLiga EA Sports · J17",
-      "title": "Athletic Club – Real Betis",
-      "channels": [
-        "DAZN LaLiga",
-        "DAZN"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-21",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "premier",
-      "comp": "Premier League · J16",
-      "title": "Chelsea – Aston Villa",
-      "channels": [
-        "DAZN",
-        "DAZN 1",
-        "M+ Vamos"
-      ],
-      "top": false,
-      "note": "Movistar Plus+ lo emite desde las 20:50"
-    },
     {
       "date": "2026-12-22",
       "time": "01:00",
@@ -78,9 +23,8 @@
       "comp": "X²O Trofee · Hofstade",
       "title": "Élite femenina y masculina",
       "channels": [
-        "HBO Max",
         "Eurosport 1",
-        "DAZN"
+        "HBO Max"
       ],
       "top": false,
       "note": "Salidas a las 13:45 (élite femenina) y a las 15:00 (élite masculina); emisión desde las 13:40 y las 14:55"
@@ -99,7 +43,7 @@
     },
     {
       "date": "2026-12-22",
-      "time": "19:00",
+      "time": "19:45",
       "sport": "baloncesto",
       "league": "euroliga",
       "comp": "Euroliga · J19",
@@ -107,7 +51,8 @@
       "channels": [
         "M+ Baloncesto 5"
       ],
-      "top": false
+      "top": false,
+      "note": "Se juega en Sofía (Arena Armeets)"
     },
     {
       "date": "2026-12-22",
@@ -183,10 +128,11 @@
       "comp": "X²O Trofee · Loenhout (Azencross)",
       "title": "Élite femenina y masculina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": false,
-      "note": "Salidas a las 13:45 (élite femenina) y a las 15:00 (élite masculina); emisión desde las 13:40 y las 14:55. También en la programación de Movistar Plus+ (canal por confirmar); una guía lo da en Eurosport 1, sin confirmar"
+      "note": "Salidas a las 13:45 (élite femenina) y a las 15:00 (élite masculina); emisión desde las 13:40 y las 14:55"
     },
     {
       "date": "2026-12-23",
@@ -297,10 +243,11 @@
       "comp": "Superprestige · Heusden-Zolder",
       "title": "Élite femenina y masculina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": false,
-      "note": "Kerstcross. Salidas a las 13:40 (élite femenina) y a las 15:10 (élite masculina); emisión desde las 13:35 y las 15:05 según la programación de Movistar Plus+ (canal por confirmar)"
+      "note": "Primera vez que Zolder corre el día de Navidad. Salidas a las 13:40 (élite femenina) y a las 15:10 (élite masculina); emisión desde las 13:35 y las 15:05"
     },
     {
       "date": "2026-12-25",
@@ -311,7 +258,8 @@
       "title": "New York Knicks – San Antonio Spurs",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto"
+        "DAZN Baloncesto",
+        "Movistar Plus+"
       ],
       "top": false,
       "note": "Día de Navidad"
@@ -325,7 +273,8 @@
       "title": "Boston Celtics – Miami Heat",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto 2"
+        "DAZN Baloncesto 2",
+        "M+ Vamos"
       ],
       "top": false,
       "note": "Día de Navidad"
@@ -339,7 +288,8 @@
       "title": "Los Angeles Lakers – Philadelphia 76ers",
       "channels": [
         "DAZN",
-        "DAZN Baloncesto 3"
+        "DAZN Baloncesto 3",
+        "M+ Vamos"
       ],
       "top": false,
       "note": "Día de Navidad"
@@ -352,10 +302,12 @@
       "comp": "NBA · Día de Navidad",
       "title": "Minnesota Timberwolves – Oklahoma City Thunder",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto",
+        "M+ Vamos"
       ],
       "top": false,
-      "note": "Noche de Navidad: madrugada del viernes al sábado. Canal DAZN Baloncesto por confirmar"
+      "note": "Noche de Navidad: madrugada del viernes al sábado"
     },
     {
       "date": "2026-12-26",
@@ -365,10 +317,12 @@
       "comp": "NBA · Día de Navidad",
       "title": "Golden State Warriors – Denver Nuggets",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 2",
+        "M+ Vamos"
       ],
       "top": false,
-      "note": "Noche de Navidad: madrugada del viernes al sábado. Canal DAZN Baloncesto por confirmar"
+      "note": "Noche de Navidad: madrugada del viernes al sábado"
     },
     {
       "date": "2026-12-26",
@@ -391,10 +345,11 @@
       "comp": "Copa del Mundo de ciclocross · Gavere",
       "title": "Élite femenina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": false,
-      "note": "Salida a las 13:40; emisión desde las 13:30. También en la programación de Movistar Plus+ (canal por confirmar). Teledeporte por confirmar"
+      "note": "Salida a las 13:40; emisión desde las 13:30"
     },
     {
       "date": "2026-12-26",
@@ -404,10 +359,11 @@
       "comp": "Copa del Mundo de ciclocross · Gavere",
       "title": "Élite masculina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": true,
-      "note": "Salida a las 15:10; emisión desde las 15:00. También en la programación de Movistar Plus+ (canal por confirmar). Teledeporte por confirmar"
+      "note": "Salida a las 15:10; emisión desde las 15:00"
     },
     {
       "date": "2026-12-26",
@@ -527,7 +483,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "Derbi catalán. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-27",
@@ -551,10 +507,11 @@
       "comp": "Copa del Mundo de ciclocross · Namur",
       "title": "Élite femenina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": false,
-      "note": "Salida a las 13:40; emisión desde las 13:30 según la programación de Movistar Plus+ (canal por confirmar). Hora de conexión de HBO Max y Teledeporte por confirmar"
+      "note": "Salida a las 13:40; emisión desde las 13:30"
     },
     {
       "date": "2026-12-27",
@@ -577,10 +534,11 @@
       "comp": "Copa del Mundo de ciclocross · Namur",
       "title": "Élite masculina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": true,
-      "note": "Salida a las 15:10; emisión desde las 15:00 según la programación de Movistar Plus+ (canal por confirmar). Hora de conexión de HBO Max y Teledeporte por confirmar"
+      "note": "Salida a las 15:10; emisión desde las 15:00"
     },
     {
       "date": "2026-12-27",
@@ -686,20 +644,7 @@
         "Esport3"
       ],
       "top": true,
-      "note": "Primer Clásico de la Liga Endesa, en el Palau Blaugrana. Canal DAZN Baloncesto por confirmar"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Houston Rockets – Oklahoma City Thunder",
-      "channels": [
-        "Prime Video"
-      ],
-      "top": false,
-      "note": "Emisión en Prime Video según una sola guía; pendiente de confirmar"
+      "note": "Primer Clásico de la Liga Endesa, en el Palau Blaugrana. En la ficha de Movistar Plus+ figura desde las 20:00. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-28",
@@ -713,15 +658,133 @@
       ],
       "top": false,
       "note": "Noche del domingo al lunes. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Boston Celtics – Cleveland Cavaliers",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Denver Nuggets – Minnesota Timberwolves",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:30",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Copa del Mundo de ciclocross · Besançon",
+      "title": "Élite femenina",
+      "channels": [
+        "Eurosport 2",
+        "HBO Max"
+      ],
+      "top": false,
+      "note": "Emisión desde las 13:30"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "15:00",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Copa del Mundo de ciclocross · Besançon",
+      "title": "Élite masculina",
+      "channels": [
+        "Eurosport 2",
+        "HBO Max"
+      ],
+      "top": true,
+      "note": "Emisión desde las 15:00"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Hull City – Leeds United",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Tottenham – Brighton",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Baskonia – Valencia Basket",
+      "channels": [
+        "Movistar Plus+"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Real Madrid – Dubai Basketball",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": true,
+      "note": "En el Movistar Arena. Movistar Plus+ emite la Euroliga; canal por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Everton – Manchester City",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
     }
   ],
   "horizon": [
     {
-      "when": "29 dic 2026–3 ene 2027",
+      "when": "30 dic 2026–3 ene 2027",
       "sport": "ciclismo",
       "league": "ciclocross",
-      "title": "Copa del Mundo de ciclocross · Bloque de Navidad",
-      "note": "Besançon (29) y Zonhoven (3 de enero). Entre medias, Superprestige en Diegem (30, nocturna) y Gullegem (2 ene), y X²O en Baal (1 ene). Todo en HBO Max."
+      "title": "Ciclocross · Diegem, Baal, Gullegem y Zonhoven",
+      "note": "Superprestige nocturna en Diegem (30), X²O en Baal (1 ene), Superprestige en Gullegem (2 ene) y Copa del Mundo en Zonhoven (3 ene)."
     },
     {
       "when": "1–10 ene 2027",
