@@ -1,111 +1,6 @@
 {
-  "updated": "2026-12-22T07:48:00+01:00",
+  "updated": "2026-12-23T07:51:00+01:00",
   "events": [
-    {
-      "date": "2026-12-22",
-      "time": "01:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Cleveland Cavaliers – New York Knicks",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false,
-      "note": "Madrugada del lunes al martes"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "13:40",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "X²O Trofee · Hofstade",
-      "title": "Élite femenina y masculina",
-      "channels": [
-        "Eurosport 1",
-        "HBO Max"
-      ],
-      "top": false,
-      "note": "Salidas a las 13:45 (élite femenina) y a las 15:00 (élite masculina); emisión desde las 13:40 y las 14:55"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "18:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Besiktas – Fenerbahçe",
-      "channels": [
-        "M+ Vamos 3"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-22",
-      "time": "19:45",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Hapoel Tel Aviv – Partizan",
-      "channels": [
-        "M+ Baloncesto 5"
-      ],
-      "top": false,
-      "note": "Se juega en Sofía (Arena Armeets)"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "20:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "ASVEL – Barça",
-      "channels": [
-        "M+ Baloncesto 2"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "20:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Bayern Múnich – Olympiacos",
-      "channels": [
-        "M+ Baloncesto 4"
-      ],
-      "top": false,
-      "note": "Una guía lo da a las 20:30"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "20:30",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Virtus Bolonia – Real Madrid",
-      "channels": [
-        "Movistar Plus+",
-        "M+ Baloncesto"
-      ],
-      "top": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "otros",
-      "comp": "Supercopa de Italia · Final",
-      "title": "Inter – Lazio",
-      "channels": [
-        "DAZN",
-        "DAZN 1"
-      ],
-      "top": true,
-      "note": "A partido único en San Siro (Milán)"
-    },
     {
       "date": "2026-12-23",
       "time": "04:30",
@@ -146,7 +41,7 @@
         "M+ Vamos 2"
       ],
       "top": true,
-      "note": "En Kuwait (estadio Jaber Al-Ahmad). Al-Nassr ganó 2-0 al Al-Kholood en la segunda semifinal. Movistar Plus+ la emite desde las 16:55"
+      "note": "En Kuwait (estadio Jaber Al-Ahmad). En semifinales, Al-Ahli ganó 2-0 al Al-Qadsiah y Al-Nassr 2-0 al Al-Kholood. Movistar Plus+ la emite desde las 16:55"
     },
     {
       "date": "2026-12-23",
@@ -470,7 +365,7 @@
         "ETB2"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "Uno de los partidos del Baskonia en abierto en EITB. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-27",
@@ -715,6 +610,32 @@
     },
     {
       "date": "2026-12-29",
+      "time": "18:45",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Fenerbahçe – Panathinaikos",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Hapoel Tel Aviv – Maccabi Tel Aviv",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Derbi de Tel Aviv. Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-29",
       "time": "20:30",
       "sport": "futbol",
       "league": "premier",
@@ -753,6 +674,19 @@
     },
     {
       "date": "2026-12-29",
+      "time": "20:45",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Partizan – Žalgiris Kaunas",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-29",
       "time": "21:00",
       "sport": "baloncesto",
       "league": "euroliga",
@@ -762,7 +696,7 @@
         "Por confirmar"
       ],
       "top": true,
-      "note": "En el Movistar Arena. Movistar Plus+ emite la Euroliga; canal por confirmar"
+      "note": "En el Movistar Arena. Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
     },
     {
       "date": "2026-12-29",
@@ -776,15 +710,185 @@
       ],
       "top": false,
       "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "04:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Los Angeles Lakers – Houston Rockets",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del martes al miércoles. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Anadolu Efes – Barça",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": true,
+      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:30",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Superprestige · Diegem (nocturna)",
+      "title": "Élite femenina y masculina",
+      "channels": [
+        "HBO Max"
+      ],
+      "top": false,
+      "note": "Carrera nocturna. Salidas a las 18:30 (élite femenina) y a las 20:00 (élite masculina). Eurosport la emite en Europa; canal de Eurosport en España por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Bayern Múnich – Beşiktaş",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Coventry City – Brentford",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Crystal Palace – Bournemouth",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Fulham – Arsenal",
+      "channels": [
+        "DAZN",
+        "Movistar Plus+",
+        "M+ Liga de Campeones"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Manchester United – Sunderland",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Newcastle United – Nottingham Forest",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Virtus Bolonia – Olimpia Milán",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Derbi italiano. Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:45",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Paris Basketball – Estrella Roja",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "21:15",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Aston Villa – Liverpool",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "21:15",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J18",
+      "title": "Ipswich Town – Chelsea",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
     }
   ],
   "horizon": [
     {
-      "when": "30 dic 2026–3 ene 2027",
+      "when": "1–3 ene 2027",
       "sport": "ciclismo",
       "league": "ciclocross",
-      "title": "Ciclocross · Diegem, Baal, Gullegem y Zonhoven",
-      "note": "Superprestige nocturna en Diegem (30), X²O en Baal (1 ene), Superprestige en Gullegem (2 ene) y Copa del Mundo en Zonhoven (3 ene)."
+      "title": "Ciclocross · Baal, Gullegem y Zonhoven",
+      "note": "X²O en Baal (1 ene), última Superprestige en Gullegem (2 ene) y Copa del Mundo en Zonhoven (3 ene)."
     },
     {
       "when": "1–10 ene 2027",
