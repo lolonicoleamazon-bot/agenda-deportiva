@@ -1,109 +1,6 @@
 {
-  "updated": "2026-12-23T07:51:00+01:00",
+  "updated": "2026-12-24T07:55:00+01:00",
   "events": [
-    {
-      "date": "2026-12-23",
-      "time": "04:30",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Golden State Warriors – Dallas Mavericks",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false,
-      "note": "Madrugada del martes al miércoles"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "13:40",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "X²O Trofee · Loenhout (Azencross)",
-      "title": "Élite femenina y masculina",
-      "channels": [
-        "Eurosport 1",
-        "HBO Max"
-      ],
-      "top": false,
-      "note": "Salidas a las 13:45 (élite femenina) y a las 15:00 (élite masculina); emisión desde las 13:40 y las 14:55"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "17:00",
-      "sport": "futbol",
-      "league": "otros",
-      "comp": "Supercopa de Arabia Saudí · Final",
-      "title": "Al-Ahli – Al-Nassr",
-      "channels": [
-        "M+ Liga de Campeones",
-        "M+ Vamos 2"
-      ],
-      "top": true,
-      "note": "En Kuwait (estadio Jaber Al-Ahmad). En semifinales, Al-Ahli ganó 2-0 al Al-Qadsiah y Al-Nassr 2-0 al Al-Kholood. Movistar Plus+ la emite desde las 16:55"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "17:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Dubai Basketball – Panathinaikos",
-      "channels": [
-        "M+ Baloncesto 3"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "19:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Žalgiris Kaunas – Valencia Basket",
-      "channels": [
-        "M+ Baloncesto 2"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "20:00",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Estrella Roja – Baskonia",
-      "channels": [
-        "M+ Vamos",
-        "M+ Baloncesto"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "20:05",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Maccabi Tel Aviv – Anadolu Efes",
-      "channels": [
-        "M+ Baloncesto 3"
-      ],
-      "top": false
-    },
-    {
-      "date": "2026-12-23",
-      "time": "20:30",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J19",
-      "title": "Olimpia Milán – Paris Basketball",
-      "channels": [
-        "M+ Baloncesto 4"
-      ],
-      "top": false
-    },
     {
       "date": "2026-12-24",
       "time": "01:30",
@@ -157,7 +54,7 @@
         "Movistar Plus+"
       ],
       "top": false,
-      "note": "Día de Navidad"
+      "note": "Día de Navidad. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-25",
@@ -172,7 +69,7 @@
         "M+ Vamos"
       ],
       "top": false,
-      "note": "Día de Navidad"
+      "note": "Día de Navidad. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-25",
@@ -187,7 +84,7 @@
         "M+ Vamos"
       ],
       "top": false,
-      "note": "Día de Navidad"
+      "note": "Día de Navidad. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -202,7 +99,7 @@
         "M+ Vamos"
       ],
       "top": false,
-      "note": "Noche de Navidad: madrugada del viernes al sábado"
+      "note": "Noche de Navidad: madrugada del viernes al sábado. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -217,7 +114,7 @@
         "M+ Vamos"
       ],
       "top": false,
-      "note": "Noche de Navidad: madrugada del viernes al sábado"
+      "note": "Noche de Navidad: madrugada del viernes al sábado. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -227,10 +124,11 @@
       "comp": "Premier League · J17",
       "title": "Aston Villa – Leeds United",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Boxing Day. Canal DAZN numerado por confirmar"
+      "note": "Boxing Day. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -268,10 +166,11 @@
       "comp": "Premier League · J17",
       "title": "Everton – Sunderland",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 4"
       ],
       "top": false,
-      "note": "Boxing Day. Canal DAZN numerado por confirmar"
+      "note": "Boxing Day. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -281,10 +180,11 @@
       "comp": "Premier League · J17",
       "title": "Fulham – Brighton",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Boxing Day. Canal DAZN numerado por confirmar"
+      "note": "Boxing Day. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -294,10 +194,11 @@
       "comp": "Premier League · J17",
       "title": "Ipswich Town – Brentford",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 3"
       ],
       "top": false,
-      "note": "Boxing Day. Canal DAZN numerado por confirmar"
+      "note": "Boxing Day. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -307,10 +208,11 @@
       "comp": "Premier League · J17",
       "title": "Tottenham – Bournemouth",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 2"
       ],
       "top": false,
-      "note": "Boxing Day. Canal DAZN numerado por confirmar"
+      "note": "Boxing Day. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -320,10 +222,11 @@
       "comp": "Premier League · J17",
       "title": "Hull City – Liverpool",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Boxing Day. Canal DAZN numerado por confirmar"
+      "note": "Boxing Day. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-26",
@@ -333,10 +236,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Washington Wizards – Portland Trail Blazers",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto"
       ],
-      "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-26",
@@ -347,11 +250,12 @@
       "title": "Newcastle United – Manchester City",
       "channels": [
         "DAZN",
+        "DAZN 1",
         "Movistar Plus+",
         "M+ Liga de Campeones"
       ],
       "top": true,
-      "note": "Boxing Day. Movistar Plus+ lo emite desde las 20:50"
+      "note": "Boxing Day. Emisión desde las 20:50. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -362,10 +266,12 @@
       "title": "Baskonia – Río Breogán",
       "channels": [
         "DAZN",
-        "ETB2"
+        "DAZN Baloncesto",
+        "ETB2",
+        "TVG"
       ],
       "top": false,
-      "note": "Uno de los partidos del Baskonia en abierto en EITB. Canal DAZN Baloncesto por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -375,10 +281,11 @@
       "comp": "Liga Endesa · J14",
       "title": "Joventut – Kids&Us Manresa",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 3"
       ],
       "top": false,
-      "note": "Derbi catalán. Canal DAZN Baloncesto por confirmar"
+      "note": "Derbi catalán. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -389,10 +296,11 @@
       "title": "La Laguna Tenerife – Surne Bilbao",
       "channels": [
         "DAZN",
+        "DAZN Baloncesto 2",
         "M+ Vamos"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -416,10 +324,11 @@
       "comp": "Premier League · J17",
       "title": "Coventry City – Chelsea",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -443,10 +352,11 @@
       "comp": "Liga Endesa · J14",
       "title": "Leyma Coruña – Unicaja",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -456,10 +366,11 @@
       "comp": "Liga Endesa · J14",
       "title": "San Pablo Burgos – Casademont Zaragoza",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 3"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -472,7 +383,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "En la app de DAZN, sin canal DAZN Baloncesto. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -482,10 +393,11 @@
       "comp": "Premier League · J17",
       "title": "Manchester United – Nottingham Forest",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -495,10 +407,11 @@
       "comp": "Liga Endesa · J14",
       "title": "FIATC Girona – Valencia Basket",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 2"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -511,7 +424,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN Baloncesto por confirmar"
+      "note": "En la app de DAZN, sin canal DAZN Baloncesto. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -521,10 +434,11 @@
       "comp": "Premier League · J17",
       "title": "Crystal Palace – Arsenal",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-27",
@@ -535,11 +449,25 @@
       "title": "Barça – Real Madrid",
       "channels": [
         "DAZN",
+        "DAZN Baloncesto",
         "Movistar Plus+",
         "Esport3"
       ],
       "top": true,
-      "note": "Primer Clásico de la Liga Endesa, en el Palau Blaugrana. En la ficha de Movistar Plus+ figura desde las 20:00. Canal DAZN Baloncesto por confirmar"
+      "note": "Primer Clásico de la Liga Endesa, en el Palau Blaugrana. DAZN y Movistar Plus+ conectan desde las 20:00. Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Houston Rockets – Oklahoma City Thunder",
+      "channels": [
+        "Prime Video"
+      ],
+      "top": false,
+      "note": "Domingo por la noche"
     },
     {
       "date": "2026-12-28",
@@ -549,10 +477,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Miami Heat – Charlotte Hornets",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 3"
       ],
       "top": false,
-      "note": "Noche del domingo al lunes. Canal DAZN Baloncesto por confirmar"
+      "note": "Noche del domingo al lunes"
     },
     {
       "date": "2026-12-29",
@@ -562,10 +491,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Boston Celtics – Cleveland Cavaliers",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del lunes al martes"
     },
     {
       "date": "2026-12-29",
@@ -575,10 +505,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Denver Nuggets – Minnesota Timberwolves",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 2"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del lunes al martes"
     },
     {
       "date": "2026-12-29",
@@ -616,10 +547,9 @@
       "comp": "Euroliga · J20",
       "title": "Fenerbahçe – Panathinaikos",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto 3"
       ],
-      "top": false,
-      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-29",
@@ -629,10 +559,10 @@
       "comp": "Euroliga · J20",
       "title": "Hapoel Tel Aviv – Maccabi Tel Aviv",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto 5"
       ],
       "top": false,
-      "note": "Derbi de Tel Aviv. Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "note": "Derbi de Tel Aviv"
     },
     {
       "date": "2026-12-29",
@@ -645,7 +575,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Canal DAZN numerado por confirmar. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-29",
@@ -655,10 +585,11 @@
       "comp": "Premier League · J18",
       "title": "Tottenham – Brighton",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 2"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-29",
@@ -670,7 +601,8 @@
       "channels": [
         "Movistar Plus+"
       ],
-      "top": false
+      "top": false,
+      "note": "Movistar Plus+ conecta desde las 20:10"
     },
     {
       "date": "2026-12-29",
@@ -683,7 +615,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "note": "En M+ Baloncesto 3, a continuación del Fenerbahçe – Panathinaikos de las 18:45"
     },
     {
       "date": "2026-12-29",
@@ -693,10 +625,10 @@
       "comp": "Euroliga · J20",
       "title": "Real Madrid – Dubai Basketball",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto"
       ],
       "top": true,
-      "note": "En el Movistar Arena. Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "note": "En el Movistar Arena"
     },
     {
       "date": "2026-12-29",
@@ -706,10 +638,11 @@
       "comp": "Premier League · J18",
       "title": "Everton – Manchester City",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 1"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -719,10 +652,54 @@
       "comp": "NBA · Temporada regular",
       "title": "Los Angeles Lakers – Houston Rockets",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto"
       ],
       "top": false,
-      "note": "Madrugada del martes al miércoles. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del martes al miércoles"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J15",
+      "title": "Río Breogán – Leyma Coruña",
+      "channels": [
+        "DAZN",
+        "DAZN Baloncesto",
+        "TVG"
+      ],
+      "top": false,
+      "note": "Derbi gallego. Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J15",
+      "title": "Surne Bilbao – iLERNA Lleida",
+      "channels": [
+        "DAZN",
+        "DAZN Baloncesto 2"
+      ],
+      "top": false,
+      "note": "Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "18:25",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Superprestige · Diegem (nocturna)",
+      "title": "Élite femenina",
+      "channels": [
+        "Eurosport 1",
+        "HBO Max"
+      ],
+      "top": false,
+      "note": "Carrera nocturna. Salida a las 18:30; emisión desde las 18:25"
     },
     {
       "date": "2026-12-30",
@@ -732,23 +709,49 @@
       "comp": "Euroliga · J20",
       "title": "Anadolu Efes – Barça",
       "channels": [
-        "Por confirmar"
+        "M+ Vamos"
       ],
-      "top": true,
-      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "top": true
     },
     {
       "date": "2026-12-30",
-      "time": "18:30",
+      "time": "19:30",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J15",
+      "title": "FIATC Girona – MoraBanc Andorra",
+      "channels": [
+        "DAZN",
+        "DAZN Baloncesto 3"
+      ],
+      "top": false,
+      "note": "Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:55",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "Superprestige · Diegem (nocturna)",
-      "title": "Élite femenina y masculina",
+      "title": "Élite masculina",
       "channels": [
+        "Eurosport 1",
         "HBO Max"
       ],
       "top": false,
-      "note": "Carrera nocturna. Salidas a las 18:30 (élite femenina) y a las 20:00 (élite masculina). Eurosport la emite en Europa; canal de Eurosport en España por confirmar"
+      "note": "Carrera nocturna. Salida a las 20:00; emisión desde las 19:55"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "ASVEL – Olympiacos",
+      "channels": [
+        "M+ Baloncesto 4"
+      ],
+      "top": false
     },
     {
       "date": "2026-12-30",
@@ -758,10 +761,9 @@
       "comp": "Euroliga · J20",
       "title": "Bayern Múnich – Beşiktaş",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto 5"
       ],
-      "top": false,
-      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "top": false
     },
     {
       "date": "2026-12-30",
@@ -774,7 +776,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Canal DAZN numerado por confirmar. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -787,7 +789,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Canal DAZN numerado por confirmar. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -798,10 +800,12 @@
       "title": "Fulham – Arsenal",
       "channels": [
         "DAZN",
+        "DAZN 1",
         "Movistar Plus+",
         "M+ Liga de Campeones"
       ],
-      "top": false
+      "top": false,
+      "note": "Emisión desde las 20:20. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -811,10 +815,11 @@
       "comp": "Premier League · J18",
       "title": "Manchester United – Sunderland",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 4"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -827,7 +832,7 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Canal DAZN numerado por confirmar. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -837,10 +842,10 @@
       "comp": "Euroliga · J20",
       "title": "Virtus Bolonia – Olimpia Milán",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto 2"
       ],
       "top": false,
-      "note": "Derbi italiano. Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "note": "Derbi italiano"
     },
     {
       "date": "2026-12-30",
@@ -850,10 +855,36 @@
       "comp": "Euroliga · J20",
       "title": "Paris Basketball – Estrella Roja",
       "channels": [
-        "Por confirmar"
+        "M+ Baloncesto 3"
+      ],
+      "top": false
+    },
+    {
+      "date": "2026-12-30",
+      "time": "21:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J15",
+      "title": "Unicaja – Monbus Obradoiro",
+      "channels": [
+        "DAZN",
+        "DAZN Baloncesto"
       ],
       "top": false,
-      "note": "Movistar Plus+ emite toda la Euroliga (Movistar Plus+, M+ Vamos o un canal M+ Baloncesto); canal por confirmar"
+      "note": "Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "21:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J15",
+      "title": "UCAM Murcia – Joventut",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "En la app de DAZN, sin canal DAZN Baloncesto. Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -863,10 +894,11 @@
       "comp": "Premier League · J18",
       "title": "Aston Villa – Liverpool",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN 2"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Gratis en DAZN con registro"
     },
     {
       "date": "2026-12-30",
@@ -879,7 +911,34 @@
         "DAZN"
       ],
       "top": false,
-      "note": "Canal DAZN numerado por confirmar"
+      "note": "Canal DAZN numerado por confirmar. Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "03:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Phoenix Suns – Philadelphia 76ers",
+      "channels": [
+        "DAZN",
+        "DAZN Baloncesto 2"
+      ],
+      "top": false,
+      "note": "Madrugada del miércoles al jueves"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "22:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Minnesota Timberwolves – Denver Nuggets",
+      "channels": [
+        "Prime Video"
+      ],
+      "top": false,
+      "note": "Nochevieja"
     }
   ],
   "horizon": [
@@ -959,6 +1018,13 @@
       "league": "ciclocross",
       "title": "Mundial de ciclocross · Ostende",
       "note": "Campeonato del mundo en la costa belga."
+    },
+    {
+      "when": "2–6 feb 2027",
+      "sport": "futbol",
+      "league": "otros",
+      "title": "Supercopa de España · Estambul",
+      "note": "Semifinales Barça – Atlético (2 feb) y Real Sociedad – Real Madrid (3 feb); final el 6 de febrero."
     },
     {
       "when": "1–7 mar 2027",
