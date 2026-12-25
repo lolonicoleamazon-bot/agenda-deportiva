@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-24T07:55:00+01:00",
+  "updated": "2026-12-25T07:50:00+01:00",
   "events": [
-    {
-      "date": "2026-12-24",
-      "time": "01:30",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Philadelphia 76ers – Houston Rockets",
-      "channels": [
-        "Prime Video"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "04:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Los Angeles Lakers – Denver Nuggets",
-      "channels": [
-        "Prime Video"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
-    },
     {
       "date": "2026-12-25",
       "time": "13:35",
@@ -537,7 +511,7 @@
         "HBO Max"
       ],
       "top": true,
-      "note": "Emisión desde las 15:00"
+      "note": "Salida a las 15:10; emisión desde las 15:00"
     },
     {
       "date": "2026-12-29",
@@ -599,7 +573,8 @@
       "comp": "Euroliga · J20",
       "title": "Baskonia – Valencia Basket",
       "channels": [
-        "Movistar Plus+"
+        "Movistar Plus+",
+        "M+ Baloncesto 2"
       ],
       "top": false,
       "note": "Movistar Plus+ conecta desde las 20:10"
@@ -939,6 +914,19 @@
       ],
       "top": false,
       "note": "Nochevieja"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J19",
+      "title": "Leeds United – Everton",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Año Nuevo: único partido de la Premier del día. Canal DAZN numerado por confirmar"
     }
   ],
   "horizon": [
@@ -954,7 +942,14 @@
       "sport": "tenis",
       "league": "equipos",
       "title": "United Cup",
-      "note": "Perth y Sídney, con la final el 10 en Sídney. España juega en Sídney con Bélgica y Argentina."
+      "note": "Perth y Sídney, con la final el 10 en Sídney. España (Rafa Jódar y Paula Badosa) juega en Sídney: con Argentina el lunes 4 a las 07:30 y con Bélgica el miércoles 6 a las 00:30 (hora peninsular)."
+    },
+    {
+      "when": "3 ene 2027",
+      "sport": "futbol",
+      "league": "segunda",
+      "title": "Derbi canario · UD Las Palmas – CD Tenerife",
+      "note": "LaLiga Hypermotion · J20, en el Estadio de Gran Canaria, a las 17:30 (hora peninsular). Canal por confirmar."
     },
     {
       "when": "3–16 ene 2027",
@@ -962,6 +957,13 @@
       "league": "atp-wta",
       "title": "Gira australiana ATP y WTA",
       "note": "Brisbane y Hong Kong desde el 3-4 de enero; Adelaida, Auckland y Hobart desde el 11, antes del Open de Australia."
+    },
+    {
+      "when": "5–7 ene 2027",
+      "sport": "futbol",
+      "league": "copa",
+      "title": "Copa del Rey · Octavos de final",
+      "note": "Partido único. CD Tenerife – Sevilla, CE Europa – Real Madrid, Sporting – Barça y Rayo Majadahonda – Atlético, entre otros. Horarios y canales por confirmar."
     },
     {
       "when": "9–23 ene 2027",
