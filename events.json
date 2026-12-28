@@ -1,218 +1,6 @@
 {
-  "updated": "2026-12-27T07:45:00+01:00",
+  "updated": "2026-12-28T07:50:00+01:00",
   "events": [
-    {
-      "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "Baskonia – Río Breogán",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto",
-        "ETB2",
-        "TVG"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "12:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "Joventut – Kids&Us Manresa",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 3"
-      ],
-      "top": false,
-      "note": "Derbi catalán. Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "La Laguna Tenerife – Surne Bilbao",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2",
-        "M+ Vamos"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "13:30",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "Copa del Mundo de ciclocross · Namur",
-      "title": "Élite femenina",
-      "channels": [
-        "Eurosport 1",
-        "HBO Max"
-      ],
-      "top": false,
-      "note": "Salida a las 13:40; emisión desde las 13:30"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "Copa del Mundo de ciclocross · Namur",
-      "title": "Élite masculina",
-      "channels": [
-        "Eurosport 1",
-        "HBO Max"
-      ],
-      "top": true,
-      "note": "Salida a las 15:10; emisión desde las 15:00"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "15:00",
-      "sport": "futbol",
-      "league": "premier",
-      "comp": "Premier League · J17",
-      "title": "Coventry City – Chelsea",
-      "channels": [
-        "DAZN",
-        "DAZN 1"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "Leyma Coruña – Unicaja",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "16:30",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "San Pablo Burgos – Casademont Zaragoza",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 3"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "MoraBanc Andorra – iLERNA Lleida",
-      "channels": [
-        "DAZN"
-      ],
-      "top": false,
-      "note": "En la app de DAZN, sin canal DAZN Baloncesto. Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:30",
-      "sport": "futbol",
-      "league": "premier",
-      "comp": "Premier League · J17",
-      "title": "Manchester United – Nottingham Forest",
-      "channels": [
-        "DAZN",
-        "DAZN 1"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "FIATC Girona – Valencia Basket",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "19:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "Monbus Obradoiro – UCAM Murcia",
-      "channels": [
-        "DAZN"
-      ],
-      "top": false,
-      "note": "En la app de DAZN, sin canal DAZN Baloncesto. Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "sport": "futbol",
-      "league": "premier",
-      "comp": "Premier League · J17",
-      "title": "Crystal Palace – Arsenal",
-      "channels": [
-        "DAZN",
-        "DAZN 1"
-      ],
-      "top": false,
-      "note": "Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J14",
-      "title": "Barça – Real Madrid",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto",
-        "Movistar Plus+",
-        "TV3"
-      ],
-      "top": true,
-      "note": "Primer Clásico de la Liga Endesa, en el Palau Blaugrana. En catalán en TV3 y 3Cat. DAZN y Movistar Plus+ conectan desde las 20:00. Gratis en DAZN con registro"
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:30",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Houston Rockets – Oklahoma City Thunder",
-      "channels": [
-        "Prime Video"
-      ],
-      "top": false,
-      "note": "Domingo por la noche"
-    },
     {
       "date": "2026-12-28",
       "time": "00:00",
@@ -221,11 +9,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Miami Heat – Charlotte Hornets",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto 3"
+        "DAZN"
       ],
       "top": false,
-      "note": "Noche del domingo al lunes"
+      "note": "Noche del domingo al lunes. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-29",
@@ -235,11 +22,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Boston Celtics – Cleveland Cavaliers",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
+        "DAZN"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes"
+      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-29",
@@ -249,11 +35,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Denver Nuggets – Minnesota Timberwolves",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2"
+        "DAZN"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes"
+      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-29",
@@ -267,7 +52,7 @@
         "HBO Max"
       ],
       "top": false,
-      "note": "Emisión desde las 13:30"
+      "note": "Salida a las 13:40; emisión desde las 13:30"
     },
     {
       "date": "2026-12-29",
@@ -306,7 +91,7 @@
         "M+ Baloncesto 5"
       ],
       "top": false,
-      "note": "Derbi de Tel Aviv"
+      "note": "Derbi de Tel Aviv, en Sofía (Bulgaria)"
     },
     {
       "date": "2026-12-29",
@@ -398,11 +183,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Los Angeles Lakers – Houston Rockets",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto"
+        "DAZN"
       ],
       "top": false,
-      "note": "Madrugada del martes al miércoles"
+      "note": "Madrugada del martes al miércoles. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-30",
@@ -514,19 +298,6 @@
     {
       "date": "2026-12-30",
       "time": "20:30",
-      "sport": "baloncesto",
-      "league": "euroliga",
-      "comp": "Euroliga · J20",
-      "title": "Virtus Bolonia – Olimpia Milán",
-      "channels": [
-        "M+ Baloncesto 2"
-      ],
-      "top": false,
-      "note": "Derbi italiano"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
       "sport": "futbol",
       "league": "premier",
       "comp": "Premier League · J18",
@@ -592,6 +363,19 @@
       ],
       "top": false,
       "note": "Canal DAZN numerado por confirmar. Gratis en DAZN con registro"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J20",
+      "title": "Virtus Bolonia – Olimpia Milán",
+      "channels": [
+        "M+ Baloncesto 2"
+      ],
+      "top": false,
+      "note": "Derbi italiano"
     },
     {
       "date": "2026-12-30",
@@ -668,11 +452,10 @@
       "comp": "NBA · Temporada regular",
       "title": "Phoenix Suns – Philadelphia 76ers",
       "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2"
+        "DAZN"
       ],
       "top": false,
-      "note": "Madrugada del miércoles al jueves"
+      "note": "Madrugada del miércoles al jueves. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2026-12-31",
@@ -689,7 +472,7 @@
     },
     {
       "date": "2027-01-01",
-      "time": "13:45",
+      "time": "13:40",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "X²O Trofee · Baal (GP Sven Nys)",
@@ -699,11 +482,11 @@
         "HBO Max"
       ],
       "top": false,
-      "note": "Ciclocross de Año Nuevo. Salida a las 13:45"
+      "note": "Ciclocross de Año Nuevo. Emisión de 13:40 a 14:45"
     },
     {
       "date": "2027-01-01",
-      "time": "15:00",
+      "time": "14:55",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "X²O Trofee · Baal (GP Sven Nys)",
@@ -713,7 +496,7 @@
         "HBO Max"
       ],
       "top": false,
-      "note": "Ciclocross de Año Nuevo. Salida a las 15:00"
+      "note": "Ciclocross de Año Nuevo. Emisión desde las 14:55"
     },
     {
       "date": "2027-01-01",
@@ -772,16 +555,17 @@
     },
     {
       "date": "2027-01-02",
-      "time": "15:00",
+      "time": "15:15",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "Superprestige · Gullegem",
       "title": "Élite masculina",
       "channels": [
+        "Eurosport 2",
         "HBO Max"
       ],
       "top": false,
-      "note": "Última prueba de la Superprestige. Salida a las 15:10 (la élite femenina sale a las 13:40). Canal de Eurosport por confirmar"
+      "note": "Última prueba de la Superprestige. Emisión desde las 15:15"
     },
     {
       "date": "2027-01-02",
@@ -883,6 +667,7 @@
       "comp": "Liga Endesa · J16",
       "title": "Monbus Obradoiro – Valencia Basket",
       "channels": [
+        "Movistar Plus+",
         "DAZN"
       ],
       "top": false,
@@ -942,19 +727,6 @@
     {
       "date": "2027-01-02",
       "time": "21:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J16",
-      "title": "Real Madrid – La Laguna Tenerife",
-      "channels": [
-        "DAZN"
-      ],
-      "top": true,
-      "note": "Canal DAZN Baloncesto por confirmar"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "21:00",
       "sport": "futbol",
       "league": "laliga",
       "comp": "LaLiga EA Sports · J18",
@@ -981,6 +753,19 @@
       "note": "Derbi andaluz oriental en Los Cármenes"
     },
     {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J16",
+      "title": "Real Madrid – La Laguna Tenerife",
+      "channels": [
+        "DAZN"
+      ],
+      "top": true,
+      "note": "Canal DAZN Baloncesto por confirmar"
+    },
+    {
       "date": "2027-01-03",
       "time": "12:00",
       "sport": "baloncesto",
@@ -988,7 +773,8 @@
       "comp": "Liga Endesa · J16",
       "title": "Río Breogán – UCAM Murcia",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "TVG"
       ],
       "top": false,
       "note": "Canal DAZN Baloncesto por confirmar"
@@ -1021,19 +807,6 @@
     },
     {
       "date": "2027-01-03",
-      "time": "13:40",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "Copa del Mundo de ciclocross · Zonhoven",
-      "title": "Élite femenina",
-      "channels": [
-        "HBO Max"
-      ],
-      "top": false,
-      "note": "Salida a las 13:40. Canal de Eurosport por confirmar"
-    },
-    {
-      "date": "2027-01-03",
       "time": "14:00",
       "sport": "futbol",
       "league": "segunda",
@@ -1059,6 +832,19 @@
     },
     {
       "date": "2027-01-03",
+      "time": "14:10",
+      "sport": "ciclismo",
+      "league": "ciclocross",
+      "comp": "Copa del Mundo de ciclocross · Zonhoven",
+      "title": "Élite femenina",
+      "channels": [
+        "HBO Max"
+      ],
+      "top": false,
+      "note": "También en Eurosport 2 de 14:10 a 14:50, antes de la élite masculina"
+    },
+    {
+      "date": "2027-01-03",
       "time": "15:00",
       "sport": "futbol",
       "league": "premier",
@@ -1072,16 +858,17 @@
     },
     {
       "date": "2027-01-03",
-      "time": "15:10",
+      "time": "15:00",
       "sport": "ciclismo",
       "league": "ciclocross",
       "comp": "Copa del Mundo de ciclocross · Zonhoven",
       "title": "Élite masculina",
       "channels": [
+        "Eurosport 2",
         "HBO Max"
       ],
       "top": true,
-      "note": "Cierra el ciclocross de Navidad, en el arenal de Zonhoven. Salida a las 15:10. Canal de Eurosport por confirmar"
+      "note": "Cierra el ciclocross de Navidad, en el arenal de Zonhoven. Emisión desde las 15:00"
     },
     {
       "date": "2027-01-03",
@@ -1104,7 +891,8 @@
       "comp": "LaLiga EA Sports · J18",
       "title": "Real Madrid – Getafe",
       "channels": [
-        "M+ LaLiga"
+        "M+ LaLiga",
+        "Movistar Plus+"
       ],
       "top": true,
       "note": "En el Bernabéu"
@@ -1244,6 +1032,75 @@
         "DAZN"
       ],
       "top": false
+    },
+    {
+      "date": "2027-01-04",
+      "time": "07:30",
+      "sport": "tenis",
+      "league": "equipos",
+      "comp": "United Cup · Grupo F",
+      "title": "España – Argentina",
+      "channels": [
+        "Teledeporte",
+        "RTVE Play"
+      ],
+      "top": false,
+      "note": "En Sídney. Badosa – Sierra a las 07:30, Jódar – Etcheverry a continuación (hacia las 09:00) y cierra el dobles mixto. Teledeporte previsto; gratis en RTVE Play desde las 07:25"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "19:00",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J20",
+      "title": "Leganés – Celta Fortuna",
+      "channels": [
+        "LALIGA TV Hypermotion",
+        "DAZN"
+      ],
+      "top": false,
+      "note": "En Butarque"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J15",
+      "title": "Valencia Basket – Real Madrid",
+      "channels": [
+        "DAZN",
+        "M+ Vamos"
+      ],
+      "top": true,
+      "note": "Partido aplazado de la jornada 15, en el Roig Arena. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J20",
+      "title": "Eldense – Ceuta",
+      "channels": [
+        "LALIGA TV Hypermotion",
+        "DAZN"
+      ],
+      "top": false
+    },
+    {
+      "date": "2027-01-04",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "laliga",
+      "comp": "LaLiga EA Sports · J18",
+      "title": "Real Betis – Alavés",
+      "channels": [
+        "DAZN",
+        "DAZN LaLiga"
+      ],
+      "top": false,
+      "note": "En La Cartuja. Cierra la jornada 18"
     }
   ],
   "horizon": [
@@ -1252,7 +1109,7 @@
       "sport": "tenis",
       "league": "equipos",
       "title": "United Cup",
-      "note": "Del 1 al 10 de enero en Perth y Sídney, con la final el 10 en Sídney. España (Rafa Jódar y Paula Badosa) juega en Sídney: con Argentina el lunes 4 a las 07:30 y con Bélgica el miércoles 6 a las 00:30 (hora peninsular)."
+      "note": "Del 1 al 10 de enero en Perth y Sídney, con la final el 10 en Sídney. España (Rafa Jódar y Paula Badosa) juega en Sídney: con Argentina el lunes 4 a las 07:30 y con Bélgica el miércoles 6 a las 00:30 (hora peninsular). Los partidos de España, en Teledeporte y RTVE Play."
     },
     {
       "when": "3–16 ene 2027",
