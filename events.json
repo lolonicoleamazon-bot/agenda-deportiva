@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-28T07:50:00+01:00",
+  "updated": "2026-12-29T07:48:00+01:00",
   "events": [
-    {
-      "date": "2026-12-28",
-      "time": "00:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Miami Heat – Charlotte Hornets",
-      "channels": [
-        "DAZN"
-      ],
-      "top": false,
-      "note": "Noche del domingo al lunes. Canal DAZN Baloncesto por confirmar"
-    },
     {
       "date": "2026-12-29",
       "time": "02:00",
@@ -22,10 +9,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Boston Celtics – Cleveland Cavaliers",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del lunes al martes"
     },
     {
       "date": "2026-12-29",
@@ -35,10 +23,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Denver Nuggets – Minnesota Timberwolves",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 2"
       ],
       "top": false,
-      "note": "Madrugada del lunes al martes. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del lunes al martes"
     },
     {
       "date": "2026-12-29",
@@ -183,10 +172,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Los Angeles Lakers – Houston Rockets",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto"
       ],
       "top": false,
-      "note": "Madrugada del martes al miércoles. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del martes al miércoles"
     },
     {
       "date": "2026-12-30",
@@ -239,7 +229,8 @@
       "comp": "Euroliga · J20",
       "title": "Anadolu Efes – Barça",
       "channels": [
-        "M+ Vamos"
+        "M+ Vamos",
+        "M+ Baloncesto"
       ],
       "top": true
     },
@@ -452,10 +443,11 @@
       "comp": "NBA · Temporada regular",
       "title": "Phoenix Suns – Philadelphia 76ers",
       "channels": [
-        "DAZN"
+        "DAZN",
+        "DAZN Baloncesto 2"
       ],
       "top": false,
-      "note": "Madrugada del miércoles al jueves. Canal DAZN Baloncesto por confirmar"
+      "note": "Madrugada del miércoles al jueves"
     },
     {
       "date": "2026-12-31",
@@ -510,6 +502,19 @@
       ],
       "top": false,
       "note": "Año Nuevo: único partido de la Premier del día. Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "02:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Houston Rockets – Dallas Mavericks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del viernes al sábado. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2027-01-02",
@@ -654,10 +659,10 @@
       "title": "Levante – Valencia",
       "channels": [
         "DAZN",
-        "DAZN LaLiga"
+        "Por confirmar"
       ],
       "top": false,
-      "note": "Derbi valenciano"
+      "note": "Derbi valenciano. En un canal de DAZN LaLiga; número por confirmar"
     },
     {
       "date": "2027-01-02",
@@ -713,6 +718,19 @@
     },
     {
       "date": "2027-01-02",
+      "time": "19:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Charlotte Hornets – Cleveland Cavaliers",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Sábado por la tarde. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2027-01-02",
       "time": "19:30",
       "sport": "baloncesto",
       "league": "acb",
@@ -764,6 +782,19 @@
       ],
       "top": true,
       "note": "Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Denver Nuggets – New York Knicks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Sábado por la noche, en Denver. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2027-01-03",
@@ -976,7 +1007,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal de LALIGA TV Hypermotion; número por confirmar"
+      "note": "En otro canal de LALIGA TV Hypermotion, a la vez que el derbi canario; número por confirmar"
     },
     {
       "date": "2027-01-03",
@@ -987,12 +1018,12 @@
       "title": "UD Las Palmas – CD Tenerife",
       "channels": [
         "Televisión Canaria",
-        "Replay",
+        "LALIGA TV Hypermotion",
         "DAZN",
-        "Por confirmar"
+        "Replay"
       ],
       "top": true,
-      "note": "Derbi canario en el Estadio de Gran Canaria. En abierto en Televisión Canaria y Replay. También en un canal de LALIGA TV Hypermotion; número por confirmar"
+      "note": "Derbi canario en el Estadio de Gran Canaria. En abierto en Televisión Canaria y Replay"
     },
     {
       "date": "2027-01-03",
@@ -1032,6 +1063,19 @@
         "DAZN"
       ],
       "top": false
+    },
+    {
+      "date": "2027-01-03",
+      "time": "23:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Denver Nuggets – Detroit Pistons",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Domingo por la noche, en Denver. Canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2027-01-04",
@@ -1101,6 +1145,110 @@
       ],
       "top": false,
       "note": "En La Cartuja. Cierra la jornada 18"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "01:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Indiana Pacers – Chicago Bulls",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Noche del lunes al martes. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "01:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Philadelphia 76ers – Atlanta Hawks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Noche del lunes al martes. Canal DAZN Baloncesto por confirmar"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J20",
+      "title": "Arsenal – Brentford",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J20",
+      "title": "Brighton – Bournemouth",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J20",
+      "title": "Everton – Aston Villa",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J20",
+      "title": "Nottingham Forest – Hull City",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "copa",
+      "comp": "Copa del Rey · Octavos",
+      "title": "Rayo Majadahonda – Atlético de Madrid",
+      "channels": [
+        "Movistar Plus+"
+      ],
+      "top": true,
+      "note": "Partido único en el Cerro del Espino"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "21:15",
+      "sport": "futbol",
+      "league": "premier",
+      "comp": "Premier League · J20",
+      "title": "Sunderland – Liverpool",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Canal DAZN numerado por confirmar"
     }
   ],
   "horizon": [
@@ -1123,7 +1271,7 @@
       "sport": "futbol",
       "league": "copa",
       "title": "Copa del Rey · Octavos de final",
-      "note": "Partido único. Rayo Majadahonda – Atlético (mar 5, 21:00), CE Europa – Real Madrid (mié 6, 21:00), CD Tenerife – Sevilla (jue 7, 20:00) y Sporting – Barça (jue 7, 21:00), entre otros (horas peninsulares). Todos en Movistar Plus+ salvo el CE Europa – Real Madrid, en abierto en La 1 y TV3."
+      "note": "Partido único. Rayo Majadahonda – Atlético (mar 5, 21:00), Antequera – Real Sociedad (mié 6, 16:30), Athletic – Deportivo (mié 6, 18:45), CE Europa – Real Madrid (mié 6, 21:00), Castellón – Betis (jue 7, 19:00), CD Tenerife – Sevilla (jue 7, 20:00), Sporting – Barça y Valencia – Alavés (jue 7, 21:00), en horas peninsulares. Todos en Movistar Plus+ salvo el CE Europa – Real Madrid, en abierto en La 1 y TV3."
     },
     {
       "when": "9–23 ene 2027",
