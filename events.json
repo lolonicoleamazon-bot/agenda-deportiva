@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-31T07:43:00+01:00",
+  "updated": "2027-01-01T07:48:00+01:00",
   "events": [
-    {
-      "date": "2026-12-31",
-      "time": "03:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Phoenix Suns – Philadelphia 76ers",
-      "channels": [
-        "DAZN",
-        "DAZN Baloncesto 2"
-      ],
-      "top": false,
-      "note": "Madrugada del miércoles al jueves"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "22:00",
-      "sport": "baloncesto",
-      "league": "nba",
-      "comp": "NBA · Temporada regular",
-      "title": "Minnesota Timberwolves – Denver Nuggets",
-      "channels": [
-        "Prime Video"
-      ],
-      "top": false,
-      "note": "Nochevieja"
-    },
     {
       "date": "2027-01-01",
       "time": "13:45",
@@ -688,7 +661,7 @@
         "RTVE Play"
       ],
       "top": false,
-      "note": "En Sídney. Badosa – Sierra a las 07:30, Jódar – Etcheverry a continuación (hacia las 09:00) y cierra el dobles mixto. Teledeporte previsto; RTVE Play desde las 07:25"
+      "note": "En Sídney. Badosa – Sierra a las 07:30, luego Jódar – Etcheverry y cierra el dobles mixto. Teledeporte previsto; RTVE Play desde las 07:25"
     },
     {
       "date": "2027-01-04",
@@ -772,7 +745,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal DAZN numerado (una guía lo da en DAZN 1); número por confirmar"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-05",
@@ -786,7 +759,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal DAZN numerado (una guía lo da en DAZN 4); número por confirmar"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-05",
@@ -800,7 +773,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal DAZN numerado (una guía lo da en DAZN 3); número por confirmar"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-05",
@@ -814,7 +787,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Ninguna guía le da canal DAZN numerado; puede ir solo en la app de DAZN"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-05",
@@ -827,7 +800,7 @@
         "Por confirmar"
       ],
       "top": true,
-      "note": "Partido único en el Cerro del Espino. En un canal de Movistar Plus+; canal por confirmar"
+      "note": "Partido único en el Cerro del Espino. En Movistar Plus+; canal exacto por confirmar"
     },
     {
       "date": "2027-01-05",
@@ -842,7 +815,7 @@
         "M+ Liga de Campeones"
       ],
       "top": false,
-      "note": "Movistar Plus+ conecta a las 21:05. Canal DAZN numerado por confirmar (una guía lo da en DAZN 2)"
+      "note": "Movistar Plus+ conecta a las 21:05. Canal DAZN numerado por confirmar"
     },
     {
       "date": "2027-01-06",
@@ -856,7 +829,7 @@
         "RTVE Play"
       ],
       "top": false,
-      "note": "Noche del martes al miércoles, en Sídney. Mertens – Badosa, luego Blockx – Jódar (hacia las 02:00) y cierra el dobles mixto. Teledeporte previsto; RTVE Play desde las 00:25"
+      "note": "Noche del martes al miércoles, en Sídney. Mertens – Badosa, luego Blockx – Jódar y cierra el dobles mixto. Teledeporte previsto. Si España gana el grupo, cuartos previstos el viernes 8 a las 07:30"
     },
     {
       "date": "2027-01-06",
@@ -883,7 +856,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Partido único. En un canal de Movistar Plus+; canal por confirmar"
+      "note": "Partido único. En Movistar Plus+; canal exacto por confirmar"
     },
     {
       "date": "2027-01-06",
@@ -896,7 +869,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Partido único en San Mamés. En un canal de Movistar Plus+; canal por confirmar"
+      "note": "Partido único en San Mamés. En Movistar Plus+; canal exacto por confirmar"
     },
     {
       "date": "2027-01-06",
@@ -910,7 +883,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Partido aplazado de la jornada 15. En un canal DAZN Baloncesto; número por confirmar"
+      "note": "Partido aplazado de la jornada 15. En DAZN; canal DAZN Baloncesto por confirmar"
     },
     {
       "date": "2027-01-06",
@@ -937,7 +910,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal DAZN numerado (una guía lo da en DAZN 2); número por confirmar"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-06",
@@ -951,7 +924,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal DAZN numerado (una guía lo da en DAZN 3); número por confirmar"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-06",
@@ -965,7 +938,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Ninguna guía le da canal DAZN numerado; puede ir solo en la app de DAZN"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
     },
     {
       "date": "2027-01-06",
@@ -994,7 +967,33 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En un canal DAZN numerado (una guía lo da en DAZN 1); número por confirmar"
+      "note": "En DAZN; canal DAZN numerado por confirmar (puede ir solo en la app)"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "01:30",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Philadelphia 76ers – Oklahoma City Thunder",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del miércoles al jueves"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "04:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Golden State Warriors – New York Knicks",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Madrugada del miércoles al jueves"
     },
     {
       "date": "2027-01-07",
@@ -1020,7 +1019,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Partido único en Castalia. En un canal de Movistar Plus+; canal por confirmar"
+      "note": "Partido único en Castalia. En Movistar Plus+; canal exacto por confirmar"
     },
     {
       "date": "2027-01-07",
@@ -1033,7 +1032,7 @@
         "Por confirmar"
       ],
       "top": true,
-      "note": "Partido único en el Heliodoro Rodríguez López. En un canal de Movistar Plus+; canal por confirmar"
+      "note": "Partido único en el Heliodoro Rodríguez López. En Movistar Plus+; canal exacto por confirmar"
     },
     {
       "date": "2027-01-07",
@@ -1046,7 +1045,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En el Roig Arena. En un canal de Movistar Plus+; canal por confirmar"
+      "note": "En el Roig Arena. En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
     },
     {
       "date": "2027-01-07",
@@ -1073,7 +1072,7 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "En Old Trafford. Cierra la jornada 20. En un canal DAZN numerado; número por confirmar"
+      "note": "En Old Trafford. Cierra la jornada 20. Canal DAZN numerado por confirmar"
     },
     {
       "date": "2027-01-07",
@@ -1100,17 +1099,91 @@
         "Por confirmar"
       ],
       "top": false,
-      "note": "Partido único en Mestalla. En otro canal de Movistar Plus+ (M+ LaLiga y Movistar Plus+ dan el Sporting – Barça); canal por confirmar"
+      "note": "Partido único en Mestalla. En Movistar Plus+ (M+ LaLiga da el Sporting – Barça); canal exacto por confirmar. Una guía lo da también en Teledeporte y RTVE Play, sin confirmar"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "04:00",
+      "sport": "baloncesto",
+      "league": "nba",
+      "comp": "NBA · Temporada regular",
+      "title": "Los Angeles Lakers – Boston Celtics",
+      "channels": [
+        "Prime Video"
+      ],
+      "top": false,
+      "note": "Madrugada del jueves al viernes. Clásico de la NBA"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J17",
+      "title": "Recoletas Salud San Pablo Burgos – La Laguna Tenerife",
+      "channels": [
+        "Movistar Plus+",
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Abre la jornada 17"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J21",
+      "title": "Baskonia – Virtus Bolonia",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En el Buesa Arena. En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J21",
+      "title": "Sabadell – Real Valladolid",
+      "channels": [
+        "LALIGA TV Hypermotion",
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Abre la jornada 21 en la Nova Creu Alta"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "21:00",
+      "sport": "baloncesto",
+      "league": "acb",
+      "comp": "Liga Endesa · J17",
+      "title": "Kids&Us Manresa – Barça",
+      "channels": [
+        "Esport3",
+        "DAZN"
+      ],
+      "top": true,
+      "note": "Derbi catalán en el Nou Congost. En abierto en Esport3"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "laliga",
+      "comp": "LaLiga EA Sports · J19",
+      "title": "Elche – Getafe",
+      "channels": [
+        "M+ LaLiga"
+      ],
+      "top": false,
+      "note": "Abre la jornada 19 en el Martínez Valero"
     }
   ],
   "horizon": [
-    {
-      "when": "1–10 ene 2027",
-      "sport": "tenis",
-      "league": "equipos",
-      "title": "United Cup",
-      "note": "Del 1 al 10 de enero en Perth y Sídney, con la final el 10 en Sídney. España (Rafa Jódar y Paula Badosa) juega en Sídney: con Argentina el lunes 4 a las 07:30 y con Bélgica el miércoles 6 a las 00:30 (hora peninsular). Los partidos de España, en Teledeporte y RTVE Play."
-    },
     {
       "when": "3–16 ene 2027",
       "sport": "tenis",
