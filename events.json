@@ -1,48 +1,6 @@
 {
-  "updated": "2027-01-01T07:48:00+01:00",
+  "updated": "2027-01-02T07:44:00+01:00",
   "events": [
-    {
-      "date": "2027-01-01",
-      "time": "13:45",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "X²O Trofee · Baal (GP Sven Nys)",
-      "title": "Élite femenina",
-      "channels": [
-        "Eurosport 2",
-        "HBO Max"
-      ],
-      "top": false,
-      "note": "Ciclocross de Año Nuevo. Salida a las 13:45"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:00",
-      "sport": "ciclismo",
-      "league": "ciclocross",
-      "comp": "X²O Trofee · Baal (GP Sven Nys)",
-      "title": "Élite masculina",
-      "channels": [
-        "Eurosport 2",
-        "HBO Max"
-      ],
-      "top": false,
-      "note": "Ciclocross de Año Nuevo. Salida a las 15:00"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "21:00",
-      "sport": "futbol",
-      "league": "premier",
-      "comp": "Premier League · J19",
-      "title": "Leeds United – Everton",
-      "channels": [
-        "DAZN",
-        "DAZN 1"
-      ],
-      "top": false,
-      "note": "Año Nuevo: único partido de la Premier del día. Emisión desde las 20:50"
-    },
     {
       "date": "2027-01-02",
       "time": "02:30",
@@ -997,6 +955,19 @@
     },
     {
       "date": "2027-01-07",
+      "time": "18:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J21",
+      "title": "Maccabi Tel Aviv – Panathinaikos",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar. Hora según las guías: 18:00 (alguna da 18:20)"
+    },
+    {
+      "date": "2027-01-07",
       "time": "18:30",
       "sport": "baloncesto",
       "league": "euroliga",
@@ -1023,6 +994,19 @@
     },
     {
       "date": "2027-01-07",
+      "time": "19:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J21",
+      "title": "Žalgiris Kaunas – Paris Basketball",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
+    },
+    {
+      "date": "2027-01-07",
       "time": "20:00",
       "sport": "futbol",
       "league": "copa",
@@ -1046,6 +1030,19 @@
       ],
       "top": false,
       "note": "En el Roig Arena. En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:30",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J21",
+      "title": "Olimpia Milano – Hapoel Tel Aviv",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
     },
     {
       "date": "2027-01-07",
@@ -1116,17 +1113,29 @@
     },
     {
       "date": "2027-01-08",
-      "time": "20:00",
+      "time": "17:00",
       "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J17",
-      "title": "Recoletas Salud San Pablo Burgos – La Laguna Tenerife",
+      "league": "euroliga",
+      "comp": "Euroliga · J21",
+      "title": "Dubai Basketball – Bayern Múnich",
       "channels": [
-        "Movistar Plus+",
-        "DAZN"
+        "Por confirmar"
       ],
       "top": false,
-      "note": "Abre la jornada 17"
+      "note": "En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:00",
+      "sport": "baloncesto",
+      "league": "euroliga",
+      "comp": "Euroliga · J21",
+      "title": "Crvena Zvezda – ASVEL",
+      "channels": [
+        "Por confirmar"
+      ],
+      "top": false,
+      "note": "En Movistar Plus+, que emite en exclusiva la Euroliga; canal por confirmar"
     },
     {
       "date": "2027-01-08",
@@ -1158,20 +1167,6 @@
     {
       "date": "2027-01-08",
       "time": "21:00",
-      "sport": "baloncesto",
-      "league": "acb",
-      "comp": "Liga Endesa · J17",
-      "title": "Kids&Us Manresa – Barça",
-      "channels": [
-        "Esport3",
-        "DAZN"
-      ],
-      "top": true,
-      "note": "Derbi catalán en el Nou Congost. En abierto en Esport3"
-    },
-    {
-      "date": "2027-01-08",
-      "time": "21:00",
       "sport": "futbol",
       "league": "laliga",
       "comp": "LaLiga EA Sports · J19",
@@ -1181,6 +1176,132 @@
       ],
       "top": false,
       "note": "Abre la jornada 19 en el Martínez Valero"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "14:00",
+      "sport": "futbol",
+      "league": "laliga",
+      "comp": "LaLiga EA Sports · J19",
+      "title": "Atlético de Madrid – Racing de Santander",
+      "channels": [
+        "M+ LaLiga"
+      ],
+      "top": true,
+      "note": "En el Metropolitano"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "14:00",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J21",
+      "title": "Celta Fortuna – Granada",
+      "channels": [
+        "LALIGA TV Hypermotion",
+        "DAZN",
+        "TVG",
+        "Replay"
+      ],
+      "top": false,
+      "note": "En Barreiro. En abierto en TVG y Replay"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "16:15",
+      "sport": "futbol",
+      "league": "laliga",
+      "comp": "LaLiga EA Sports · J19",
+      "title": "Deportivo – Rayo Vallecano",
+      "channels": [
+        "DAZN",
+        "DAZN LaLiga"
+      ],
+      "top": false,
+      "note": "En Riazor. Gratis en la app de DAZN con registro"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "16:15",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J21",
+      "title": "Albacete – Andorra",
+      "channels": [
+        "LALIGA TV Hypermotion",
+        "DAZN"
+      ],
+      "top": false,
+      "note": "En el Carlos Belmonte"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "18:30",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J21",
+      "title": "Almería – UD Las Palmas",
+      "channels": [
+        "Por confirmar",
+        "DAZN"
+      ],
+      "top": true,
+      "note": "En el UD Almería Stadium. En un canal de LALIGA TV Hypermotion (coincide con el Mallorca – Oviedo); número por confirmar"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "18:30",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J21",
+      "title": "Mallorca – Real Oviedo",
+      "channels": [
+        "Por confirmar",
+        "DAZN"
+      ],
+      "top": false,
+      "note": "En Son Moix. En un canal de LALIGA TV Hypermotion (coincide con el Almería – Las Palmas); número por confirmar"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "laliga",
+      "comp": "LaLiga EA Sports · J19",
+      "title": "Real Madrid – Levante",
+      "channels": [
+        "DAZN",
+        "DAZN LaLiga"
+      ],
+      "top": true,
+      "note": "En el Bernabéu"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "21:00",
+      "sport": "futbol",
+      "league": "segunda",
+      "comp": "LaLiga Hypermotion · J21",
+      "title": "Ceuta – Girona",
+      "channels": [
+        "LALIGA TV Hypermotion",
+        "DAZN"
+      ],
+      "top": false,
+      "note": "En el Alfonso Murube"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "21:00",
+      "sport": "motor",
+      "league": "motos",
+      "comp": "Rally Dakar 2027",
+      "title": "Rally Dakar 2027 · Prólogo",
+      "channels": [
+        "DAZN"
+      ],
+      "top": false,
+      "note": "Programa diario «Zona Dakar» en DAZN a las 21:00, sin directo íntegro de las etapas. Teledeporte y RTVE Play lo darán en abierto; horario por anunciar. Primera salida de motos hacia las 08:00. Con Fernando Alonso y Carlos Sainz en coches"
     }
   ],
   "horizon": [
@@ -1196,14 +1317,14 @@
       "sport": "futbol",
       "league": "copa",
       "title": "Copa del Rey · Octavos de final",
-      "note": "Partido único. Rayo Majadahonda – Atlético (mar 5, 21:00), Antequera – Real Sociedad (mié 6, 16:30), Athletic – Deportivo (mié 6, 18:45), CE Europa – Real Madrid (mié 6, 21:00, en abierto en La 1 y TV3), Castellón – Betis (jue 7, 19:00), CD Tenerife – Sevilla (jue 7, 20:00), Sporting – Barça (jue 7, 21:00, M+ LaLiga y Movistar Plus+) y Valencia – Alavés (jue 7, 21:00), en horas peninsulares. Los demás, en Movistar Plus+."
+      "note": "Partido único. Rayo Majadahonda – Atlético (mar 5, 21:00), Antequera – Real Sociedad (mié 6, 16:30), Athletic – Deportivo (mié 6, 18:45), CE Europa – Real Madrid (mié 6, 21:00, en abierto en La 1 y TV3), Castellón – Betis (jue 7, 19:00), CD Tenerife – Sevilla (jue 7, 20:00), Sporting – Barça (jue 7, 21:00, M+ LaLiga y Movistar Plus+) y Valencia – Alavés (jue 7, 21:00), en horas peninsulares. Los demás, en Movistar Plus+, canal por confirmar."
     },
     {
       "when": "9–23 ene 2027",
       "sport": "motor",
       "league": "motos",
       "title": "Rally Dakar 2027",
-      "note": "Deja Arabia Saudí: prólogo el 9 en el Estadio Algarve (Loulé-Faro), descanso el 17 en Agadir y llegada el 23 a Marrakech."
+      "note": "Deja Arabia Saudí: prólogo el 9 en el Algarve, descanso el 17 en Agadir y llegada el 23 a Marrakech. DAZN emite el programa diario «Zona Dakar» a las 21:00; Teledeporte y RTVE Play, en abierto. Con Fernando Alonso (Aston Martin) y Carlos Sainz."
     },
     {
       "when": "17 ene 2027",
